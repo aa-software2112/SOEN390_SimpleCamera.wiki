@@ -1,4 +1,4 @@
-## How versioning works
+## Versioning scheme
 * **0**.0.0 -> increment following a release
 * 0.**0**.0 -> increment if there's new functionality added (new feature)
 * 0.0.**0** -> increment if there are small changes such as bug fixes or improvements

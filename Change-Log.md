@@ -1,7 +1,7 @@
 ## How versioning works
 * **0**.0.0 -> increment following a release
 * 0.**0**.0 -> increment if there's new functionality added
-* 0.0.**0** -> increment if there's small changes such as bug fixes or improvements
+* 0.0.**0** -> increment if there are small changes such as bug fixes or improvements
 
 ***
 

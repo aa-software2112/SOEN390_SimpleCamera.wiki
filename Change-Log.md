@@ -6,7 +6,6 @@
 ***
 
 
-## **Version 1.0.1** 
-[[PR #1](https://github.com/aa-software2112/SOEN390_SimpleCamera/pull/1)]
+## **Version 1.0.1** [[PR #1](https://github.com/aa-software2112/SOEN390_SimpleCamera/pull/1)]
 * Fixed issues related to string files
 * Added gradle.properties file to the project

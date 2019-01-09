@@ -1,7 +1,7 @@
 ## Contribution Checklist!
 
 ### Breakdown from Feature to Tasks
-* Feature/(Optional) Epic > Story > Tasks (Issues)
+* Feature/(Optional) Epic (Label) > Story (Issue) > Tasks (Issues)
 * Each story must have a feature label (name of feature), an optional epic label, and a "story" label
 * Each task must have a "task" label, the label corresponding to the feature it belongs to, and a link in its description to the story it is borne out of
 

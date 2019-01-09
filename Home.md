@@ -30,3 +30,12 @@
 * Add comments, resolve them, repeat until satisfied
 * Execute PR
 * **Update the _Change Log_ in this wiki accordingly**
+
+### Branch Naming Convention
+* feat/<feature_name>_<story#>
+<feature_name> should not contain capital letters, only underscores
+<story#> is the issue number corresponding to the story representing the branch
+
+* bug/<feature_name>_<bug#>
+<feature_name> same as the feature-branch variant (the feature the bug belongs to)
+<bug#> is the issue number corresponding to the bug 

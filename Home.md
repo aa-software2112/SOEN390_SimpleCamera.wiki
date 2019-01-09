@@ -9,4 +9,4 @@
 * Assign **2** people to review the PR
 * Add comments, resolve them, repeat until satisfied
 * Execute PR
-* **Update the _change log_ in this wiki accordingly**
+* **Update the _Change Log_ in this wiki accordingly**

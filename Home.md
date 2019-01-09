@@ -33,7 +33,6 @@
 
 ### Branch Naming Convention
 * feat/<feature_name>_<story#>
-
 <feature_name> should not contain capital letters, only underscores
 <story#> is the issue number corresponding to the story representing the branch
 

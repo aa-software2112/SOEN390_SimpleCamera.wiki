@@ -7,6 +7,7 @@
 * Write the priority or value (e.g. low priority)
 * Write the risk (e.g. low risk)
 * Assign each story to a feature (i.e. assign a label)
+* Reference/Link all tasks borne out of the story within the story's description
 * Assign the iteration (e.g. sprint 1)
 * Estimate the ideal time of each of the related tasks (e.g. 3 person-hours)
 * Link all commits, arch diagrams, summaries of discussions, etc

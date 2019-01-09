@@ -3,12 +3,12 @@
 ### Creating Stories
 * Give a short name for each story
 * Write the full story in the description: As user X, I want to do Y, so I can accomplish Z
-* Write the number of story points
-* Write the priority or value
-* Write the risk
+* Write the number of story points (e.g. 0, 1, 3, 5, 7, 11, etc)
+* Write the priority or value (e.g. low priority)
+* Write the risk (e.g. low risk)
 * Assign each story to a feature (i.e. assign a label)
 * Assign the iteration (e.g. sprint 1)
-* Estimate the ideal time of each of the related tasks
+* Estimate the ideal time of each of the related tasks (e.g. 3 person-hours)
 * Link all commits, arch diagrams, summaries of discussions, etc
 * Write the unit tests
 * Write the demo steps

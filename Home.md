@@ -1,4 +1,4 @@
-## Contributing Checklist!
+## Contribution Checklist!
 
 ### Committing 
 * Always include the issue number in each commit message (e.g. #51)

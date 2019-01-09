@@ -14,7 +14,8 @@
 * Assign each story to a feature (i.e. assign a label)
 * Reference/Link all tasks borne out of the story within the story's description
 * Assign the iteration (e.g. sprint 1)
-* Estimate the ideal time of each of the related tasks (e.g. 3 person-hours)
+* Estimate the ideal time for the story as a whole (in ideal-hours)
+* Estimate the ideal time of each of the related tasks (e.g. 3 ideal-hours)
 * Link all commits, arch diagrams, summaries of discussions, etc
 * Write the unit tests
 * Write the demo steps

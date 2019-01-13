@@ -1,5 +1,9 @@
 This repository uses Travis CI for testing purposes. A tentative desired set of steps (still not yet implemented) for the testing environment is as follows:
 
+[Intro to unit testing with Kotlin](https://github.com/dbacinski/Android-Testing-With-Kotlin/blob/master/docs/Unit-Testing-Introduction.md)
+
+[Mocking dependencies using Mockito](https://github.com/dbacinski/Android-Testing-With-Kotlin/blob/master/docs/Unit-Testing-Mockito.md)
+
 Application Level Testing - Note that these steps are for testing the functionality (which runs on the android runtime) of the application - they are not java-based unit tests (of methods or classes)
 1. Clean the previous application build
 2. Build the current version of the application - debug and (optionally) release

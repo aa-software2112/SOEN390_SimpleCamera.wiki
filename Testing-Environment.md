@@ -1,0 +1,15 @@
+This repository uses Travis CI for testing purposes. A tentative desired set of steps (still not yet implemented) for the testing environment is as follows:
+
+Application Level Testing - Note that these steps are for testing the functionality (which runs on the android runtime) of the application - they are not java-based unit tests (of methods or classes)
+1. Clean the previous application build
+2. Build the current version of the application - debug and (optionally) release
+3. Start an emulator specified by the model _<pick an emulator>_ specified by emulator -avd avd_name ([See this link for more information for deploying app on emulator)](https://developer.android.com/studio/build/building-cmdline))
+4. Install the debug application using "adb" 
+5. Create a test script (in any language) that will send to the command line, adb commands that will allow sending specific events to the emulator in order to test specific functionality.
+
+Unit level testing - Note this runs unit tests whose purpose is to test at the class and function level - not the application functionality
+1. Clean the previous application build
+2. Build the current version of the application - debug and (optionally) release
+3. Create unit tests in Android Studio ([See section 2.3 for details on how to do this](http://www.vogella.com/tutorials/AndroidTesting/article.html#androidtesting_unittests))
+4. Run "gradlew test" to run the unit tests created in step 3
+

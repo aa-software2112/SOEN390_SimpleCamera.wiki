@@ -9,5 +9,5 @@
 * Add a linter (see what they use and take that) - Laura
 * ADB emulates phone in the command line, lets us emulate with CI
 ## Sprint 2
-Full backlog with all the information for all releases
-Towards end of sprint, create release report
+* Full backlog with all the information for all releases
+* Towards end of sprint, create release report

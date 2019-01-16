@@ -4,7 +4,7 @@ This repository uses Travis CI for testing purposes. A tentative desired set of 
 
 [Mocking dependencies using Mockito](https://github.com/dbacinski/Android-Testing-With-Kotlin/blob/master/docs/Unit-Testing-Mockito.md)
 
-[Various testing frameworks] (https://spin.atomicobject.com/2018/10/07/kotlin-unit-testing/)
+[Various testing frameworks](https://spin.atomicobject.com/2018/10/07/kotlin-unit-testing/)
 
 Application Level Testing - Note that these steps are for testing the functionality (which runs on the android runtime) of the application - they are not java-based unit tests (of methods or classes)
 1. Clean the previous application build

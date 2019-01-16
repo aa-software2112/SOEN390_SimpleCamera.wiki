@@ -9,7 +9,7 @@ This repository uses Travis CI for testing purposes. A tentative desired set of 
 Application Level Testing - Note that these steps are for testing the functionality (which runs on the android runtime) of the application - they are not java-based unit tests (of methods or classes)
 1. Clean the previous application build
 2. Build the current version of the application - debug and (optionally) release
-3. Start an emulator specified by the model _<pick an emulator>_ specified by emulator -avd avd_name ([See this link for more information for deploying app on emulator)](https://developer.android.com/studio/build/building-cmdline))
+3. Start an emulator specified by the model _<pick an emulator>_ specified by emulator -avd avd_name ([See this link for more information for deploying app on emulator)](https://developer.android.com/studio/build/building-cmdline)) [See this link for testing on an emulator through the command line](https://developer.android.com/studio/test/command-line)
 4. Install the debug application using "adb" 
 5. Create a test script (in any language) that will send to the command line, adb commands that will allow sending specific events to the emulator in order to test specific functionality.
 

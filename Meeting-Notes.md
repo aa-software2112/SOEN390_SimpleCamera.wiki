@@ -1,0 +1,13 @@
+# Sprint 1 Meeting 1
+2019-01-16
+* Mockup needs to be approved the second week of each sprint for the next sprint
+* There can be more than one feature per mockup
+* Everything we want in a given sprint needs to be in the mockup
+## Sprint 1
+* Unit tests just to prove that it’s been set up properly, that the unit tests are actually working (not just having the CI running)
+* Research/architectural breakdown of the app (Domain and class diagrams)
+* Add a linter (see what they use and take that) - Laura
+* ADB emulates phone in the command line, lets us emulate with CI
+## Sprint 2
+Full backlog with all the information for all releases
+Towards end of sprint, create release report

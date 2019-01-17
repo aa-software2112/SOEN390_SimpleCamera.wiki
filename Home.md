@@ -40,3 +40,7 @@
 * **bug/<feature_name>_<bug#>**
 * _<feature_name>_ same as the feature-branch variant (the feature the bug belongs to)
 * _<bug#>_ is the issue number corresponding to the bug 
+
+* **env/<affected environment component>_<issue#>
+* _<affected environment component>_ same as above, but just list the component
+* _<issue#>_ the issue number

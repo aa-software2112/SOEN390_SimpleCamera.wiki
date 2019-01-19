@@ -1,3 +1,14 @@
+# Unit Testing with JUnit
+There are two ways to run unit tests:
+### 1. Run the test suite of the class
+This will run all unit tests belonging to a single class
+![](https://drive.google.com/open?id=1B3G_GmrbZ_I-LbmMsidJFfAGTyMJqHxf)
+![](https://drive.google.com/open?id=1OwBCyQ1LZmhZll2JEu-IxagYaYiKDh3e)
+
+### 2. Run from the terminal using graddle commands
+You can run the all unit tests in the project using `./gradlew runUnitTests` through the terminal
+
+# (OLD)
 This repository uses Travis CI for testing purposes. A tentative desired set of steps (still not yet implemented) for the testing environment is as follows:
 
 [Intro to unit testing with Kotlin](https://github.com/dbacinski/Android-Testing-With-Kotlin/blob/master/docs/Unit-Testing-Introduction.md)

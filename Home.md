@@ -26,11 +26,18 @@
 * Always give a good description of what the commit is intended to do (e.g. Fixed flashing bug in the main activity)
 * Format: [#51] Fixed flashing bug in the main activity
 
-### Pull Requests 
+### Pull Requests
+* Always commence a PR from the Develop branch to your feat/test/env branch
 * Assign **2** people to review the PR
 * Add comments, resolve them, repeat until satisfied
 * Execute PR
 * **Update the _Change Log_ in this wiki accordingly**
+
+### Branches
+* **Your feat/test/env branch**: Please create a branch when you want to contribute to the repo.
+* **Develop**: Please make PR to this branch during sprints from your feat/test/env branch branch.
+* **Master**: This branch will be updated at the end of every sprint via the develop branch.
+* **Release**: This branch will be updated at the end of every release via the master branch.
 
 ### Branch Naming Convention
 * **feat/<feature_name>_<story#>**

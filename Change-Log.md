@@ -5,9 +5,17 @@
 
 ***
 
-## **Version 1.0.1** [[PR #1](https://github.com/aa-software2112/SOEN390_SimpleCamera/pull/1)] 08/01/19
+## **Version 1.0.1** [[PR #1](https://github.com/aa-software2112/SOEN390_SimpleCamera/pull/1)] 
 * Fixed issues related to string files
 * Added gradle.properties file to the project
 
 ## **Version 1.0.2** [[PR #4](https://github.com/aa-software2112/SOEN390_SimpleCamera/pull/4)] 17/1/19
 * Travis CI initial script, related to [issue #5](https://github.com/aa-software2112/SOEN390_SimpleCamera/issues/5) 
+
+## **Version 1.0.3** [[PR #23]](https://github.com/aa-software2112/SOEN390_SimpleCamera/pull/23) 21/1/19
+* Added Ktlint linting to the project's gradle file related to [[issue #22]](https://github.com/aa-software2112/SOEN390_SimpleCamera/issues/22)
+* Added Ktlint linting command to Travis CI script
+
+## **Version 1.0.4** [[PR #24]](https://github.com/aa-software2112/SOEN390_SimpleCamera/pull/24) 21/1/19
+* Added JUnit unit testing functionality to the project's gradle file related to [[issue #11]](https://github.com/aa-software2112/SOEN390_SimpleCamera/issues/11)
+

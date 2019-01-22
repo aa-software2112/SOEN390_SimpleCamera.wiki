@@ -10,7 +10,7 @@
 * Added gradle.properties file to the project
 
 ## **Version 1.0.2** [[PR #4](https://github.com/aa-software2112/SOEN390_SimpleCamera/pull/4)] 17/1/19
-* Travis CI initial script, related to [issue #5](https://github.com/aa-software2112/SOEN390_SimpleCamera/issues/5) 
+* Travis CI initial script, related to [[issue #5]](https://github.com/aa-software2112/SOEN390_SimpleCamera/issues/5) 
 
 ## **Version 1.0.3** [[PR #23]](https://github.com/aa-software2112/SOEN390_SimpleCamera/pull/23) 21/1/19
 * Added Ktlint linting to the project's gradle file related to [[issue #22]](https://github.com/aa-software2112/SOEN390_SimpleCamera/issues/22)

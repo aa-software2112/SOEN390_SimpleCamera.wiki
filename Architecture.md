@@ -1,7 +1,7 @@
 The following includes the architecture recovered from the Simple Camera Android application as well as the changes made to the architecture by our team.
 
 ## Architectural Layer Diagram
-### Development View of the 4+1 Architectural Views
+### Development View (4+1 architectural view model)
 
 ![architectural_layers](https://user-images.githubusercontent.com/21287072/51492723-cdf64900-1d80-11e9-8ed7-0bc0dedbe744.png)
 

@@ -11,3 +11,12 @@
 ## Sprint 2
 * Full backlog with all the information for all releases
 * Towards end of sprint, create release report
+
+# Sprint 1 Meeting 2
+2019-01-23
+* Finalized planning of Countdown timer feature for Sprint 2 [[Issue #16]](https://github.com/aa-software2112/SOEN390_SimpleCamera/issues/16) 
+* Need to get the feature mockup approved before the start of the next sprint
+* Need to add associations to the class diagram
+* Need to add Espresso acceptance testing to the project
+* Need to create burndown charts for future sprints
+* Need to shorten CI build time by removing 1 linting stage and release task in the compile stage

@@ -8,10 +8,13 @@
 * **Left Image:** Buttons are faded to improve sight for taking picture.
 * **Right Image:** Buttons are clickable.
 
-<img src="https://user-images.githubusercontent.com/26634887/51547646-b8daf200-1e34-11e9-8153-0e6bda8eec10.jpg" width="350">
 
-<img src="https://user-images.githubusercontent.com/26634887/51547682-c5f7e100-1e34-11e9-9f8c-609c7851343b.jpg" width="350">
 
+<img src="https://user-images.githubusercontent.com/26634887/51791629-09738780-2174-11e9-99fc-81d990fa4e3b.jpg" width="350">
+<img src="https://user-images.githubusercontent.com/26634887/51791626-06789700-2174-11e9-8101-6c00d3fe64c1.jpg" width="350">
 * **Left Image:** Selection of time delay
-* **Right Image:** Visual Countdown of time
+* **Right Image:** The time selected is shown before picture is taken.
+
+<img src="https://user-images.githubusercontent.com/26634887/51791626-06789700-2174-11e9-8101-6c00d3fe64c1.jpg" width="350">
+* **Image:** 30 sec countdown started. Top image clickable to cancel.
 

@@ -11,7 +11,7 @@
 
 
 <img src="https://user-images.githubusercontent.com/26634887/51791629-09738780-2174-11e9-99fc-81d990fa4e3b.jpg" width="350">
-<img src="https://user-images.githubusercontent.com/26634887/51791631-0aa4b480-2174-11e9-90cf-a5a2450bc734.jpg" width="350">
+<img src="https://user-images.githubusercontent.com/26634887/51791715-ec8b8400-2174-11e9-913a-57f8e555c6c2.jpg" width="350">
 
 * **Left Image:** Selection of time delay
 * **Right Image:** The time selected is shown before picture is taken.

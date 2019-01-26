@@ -11,10 +11,12 @@
 
 
 <img src="https://user-images.githubusercontent.com/26634887/51791629-09738780-2174-11e9-99fc-81d990fa4e3b.jpg" width="350">
-<img src="https://user-images.githubusercontent.com/26634887/51791626-06789700-2174-11e9-8101-6c00d3fe64c1.jpg" width="350">
+<img src="https://user-images.githubusercontent.com/26634887/51791631-0aa4b480-2174-11e9-90cf-a5a2450bc734.jpg" width="350">
+
 * **Left Image:** Selection of time delay
 * **Right Image:** The time selected is shown before picture is taken.
 
 <img src="https://user-images.githubusercontent.com/26634887/51791626-06789700-2174-11e9-8101-6c00d3fe64c1.jpg" width="350">
+
 * **Image:** 30 sec countdown started. Top image clickable to cancel.
 

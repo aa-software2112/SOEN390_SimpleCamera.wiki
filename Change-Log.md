@@ -23,3 +23,7 @@
  21/1/19
 * Added JUnit unit testing functionality to the project's gradle file related to [[issue #11]](https://github.com/aa-software2112/SOEN390_SimpleCamera/issues/11)
 
+## **Version 1.0.5** [[PR #30]](https://github.com/aa-software2112/SOEN390_SimpleCamera/pull/30)
+ 23/1/19
+* Shorten Travis CI Build Time [[issue #29]](https://github.com/aa-software2112/SOEN390_SimpleCamera/issues/29)
+

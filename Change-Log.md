@@ -27,3 +27,9 @@
  23/1/19
 * Shorten Travis CI Build Time [[issue #29]](https://github.com/aa-software2112/SOEN390_SimpleCamera/issues/29)
 
+## **Version 1.0.6** [[PR #32]](https://github.com/aa-software2112/SOEN390_SimpleCamera/pull/32)
+ 23/1/19
+* Added Robolectric support
+* Added single Robolectric test script as example [[issue #13]](https://github.com/aa-software2112/SOEN390_SimpleCamera/issues/13)
+
+

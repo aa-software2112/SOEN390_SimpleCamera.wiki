@@ -5,6 +5,8 @@ The following includes the architecture recovered from the Simple Camera Android
 
 ![architectural_layers](https://user-images.githubusercontent.com/21287072/51492723-cdf64900-1d80-11e9-8ed7-0bc0dedbe744.png)
 
+Edit 26/01/19: I noticed that the MainActivity class import the CameraPreview and vice-versa. Both class depend on each other which I find to be bad design because CameraPreview cannot be reused in another app. The dependency hierarchy above is not completely respected from this observation.
+
 ## Class Diagrams
 
 ### Activities

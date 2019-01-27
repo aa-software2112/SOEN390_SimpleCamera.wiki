@@ -2,7 +2,7 @@ The following includes the architecture recovered from the Simple Camera Android
 
 The Architectural Layer Diagram gives a high level understanding of the dependencies between different modules in our application. In this diagram, layers are concerned with the logical division of components and functionality. Modules import other modules located in a layer below theirs.
 
-The class diagram provides a detailed look at the important classes in our application. For each class, it contains the name, attributes, methods and the is-a dependencies (if any).
+The Class Diagram provides a detailed look at the important classes in our application. For each class, it contains the name, attributes, methods and the is-a dependencies (if any).
 
 ## Architectural Layer Diagram
 ### Development View (4+1 architectural view model)

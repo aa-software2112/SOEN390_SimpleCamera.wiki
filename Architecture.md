@@ -1,11 +1,16 @@
 The following includes the architecture recovered from the Simple Camera Android application as well as the changes made to the architecture by our team.
 
+The Architectural Layer Diagram gives a high level understanding of the dependencies between different modules in our application. In this diagram, layers are concerned with the logical division of components and functionality. Modules import other modules located in a layer below theirs.
+
+The class diagram provides a detailed look at the important classes in our application. For each class, it contains the name, attributes, methods and the is-a dependencies (if any).
+
 ## Architectural Layer Diagram
 ### Development View (4+1 architectural view model)
 
 ![architectural_layers](https://user-images.githubusercontent.com/21287072/51492723-cdf64900-1d80-11e9-8ed7-0bc0dedbe744.png)
 
-Edit 26/01/19: I noticed that the MainActivity class import the CameraPreview and vice-versa. Both class depend on each other which I find to be bad design because CameraPreview cannot be reused in another app. The dependency hierarchy above is not completely respected from this observation.
+**Note:** MainActivity class imports the CameraPreview and vice-versa. Both class depend on each other which is an unusual design decision because CameraPreview cannot be reused in another app. This therefore violates the above dependency hierarchy, but can be noted as an exception.
+
 
 ## Class Diagrams
 

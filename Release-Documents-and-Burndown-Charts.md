@@ -13,7 +13,7 @@
 ### **Sprint 2 Burndown Chart**
 ![Sprint 2 Burndown Chart](https://docs.google.com/spreadsheets/d/e/2PACX-1vS3irqlI8x5b4N2yeVwZQ57ZZFRQtqlnhoHNFWOTdviTXQ1CAWL7Yndd6ggRWs4SOTqIvzFovX-dZ17/pubchart?oid=448280979&format=image)
 
-[Click for Interactive version](https://docs.google.com/spreadsheets/d/e/2PACX-1vS3irqlI8x5b4N2yeVwZQ57ZZFRQtqlnhoHNFWOTdviTXQ1CAWL7Yndd6ggRWs4SOTqIvzFovX-dZ17/pubchart?oid=448280979&format=interactive)
+[Click here for Interactive version](https://docs.google.com/spreadsheets/d/e/2PACX-1vS3irqlI8x5b4N2yeVwZQ57ZZFRQtqlnhoHNFWOTdviTXQ1CAWL7Yndd6ggRWs4SOTqIvzFovX-dZ17/pubchart?oid=448280979&format=interactive)
 
 ## Release 2
 

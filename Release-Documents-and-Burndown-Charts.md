@@ -1,4 +1,4 @@
-## Team Documents
+## Project Documents
 
 [SOEN 390 Google Drive](https://drive.google.com/drive/folders/1z1v246wCFw_7S0TRhVrc-FCU3CHVVY7p)
 

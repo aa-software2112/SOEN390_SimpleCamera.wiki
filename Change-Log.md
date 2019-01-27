@@ -32,4 +32,8 @@
 * Added Robolectric support
 * Added single Robolectric test script as example [[issue #13]](https://github.com/aa-software2112/SOEN390_SimpleCamera/issues/13)
 
+## **Version 1.0.7** [[PR #31]](https://github.com/aa-software2112/SOEN390_SimpleCamera/pull/31)
+ 27/1/19
+* Added unit tests to ensure it is functioning in the Travis build #12
+
 

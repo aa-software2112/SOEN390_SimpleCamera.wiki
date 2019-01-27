@@ -34,6 +34,6 @@
 
 ## **Version 1.0.7** [[PR #31]](https://github.com/aa-software2112/SOEN390_SimpleCamera/pull/31)
  27/1/19
-* Added unit tests to ensure it is functioning in the Travis build #12
+* Added unit tests to ensure it is functioning in the Travis build [[issue #12]](https://github.com/aa-software2112/SOEN390_SimpleCamera/issues/12)
 
 

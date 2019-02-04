@@ -20,3 +20,10 @@
 
 * **Image:** 30 sec countdown started. Top image clickable to cancel.
 
+# Sprint 3
+
+## UI Redesign
+
+## Burst-shot
+
+## Gridline

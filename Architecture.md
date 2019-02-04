@@ -5,7 +5,7 @@ The Architectural Layer Diagram gives a high level understanding of the dependen
 The Class Diagram provides a detailed look at the important classes in our application. For each class, it contains the name, attributes, methods and the is-a dependencies (if any).
 
 ## Architectural Layer Diagram
-### Development View (4+1 architectural view model)
+### Development View (4+1 architectural view model) v1.0.0
 
 ![architectural_layers](https://user-images.githubusercontent.com/21287072/51492723-cdf64900-1d80-11e9-8ed7-0bc0dedbe744.png)
 
@@ -14,22 +14,22 @@ The Class Diagram provides a detailed look at the important classes in our appli
 
 ## Class Diagrams
 
-### Activities
+### Activities v1.0.0
 ![activities](https://user-images.githubusercontent.com/17257425/51503438-090c7280-1da9-11e9-916d-1baf5c3ee223.png)
 
-### Receivers
+### Receivers v1.0.0
 ![receivers](https://user-images.githubusercontent.com/17257425/51503449-1295da80-1da9-11e9-8c58-38b52f2203bb.png)
 
-### Views
+### Views v1.0.0
 ![views](https://user-images.githubusercontent.com/17257425/51503450-1295da80-1da9-11e9-9c49-cdaa8ff189bc.png)
 
-### Models
+### Models v1.0.0
 ![models](https://user-images.githubusercontent.com/17257425/51503448-11fd4400-1da9-11e9-8044-48d214525a2c.png)
 
-### Implementations
+### Implementations v1.0.0
 ![implementations](https://user-images.githubusercontent.com/17257425/51503446-11fd4400-1da9-11e9-97d5-32f42001aa72.png)
 
-### Helpers
+### Helpers v1.0.0
 ![helpers](https://user-images.githubusercontent.com/17257425/51503444-11fd4400-1da9-11e9-8616-b9a4ec08eadd.png)
 
 

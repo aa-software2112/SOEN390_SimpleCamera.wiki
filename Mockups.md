@@ -1,7 +1,7 @@
 # Table of Contents
 ### [Sprint 2](https://github.com/aa-software2112/SOEN390_SimpleCamera/wiki/Mockups#sprint-2)  
 * [Countdown Timer](https://github.com/aa-software2112/SOEN390_SimpleCamera/wiki/Mockups#countdown-timer)
-### [Sprint 3](https://github.com/aa-software2112/SOEN390_SimpleCamera/wiki/Mockups#sprint-3)
+### [Sprint 3](https://github.com/aa-software2112/SOEN390_SimpleCamera/wiki/Mockups#sprint-3-1)
 * [UI Redesign](https://github.com/aa-software2112/SOEN390_SimpleCamera/wiki/Mockups#ui-redesign)
 * [Burst-shot](https://github.com/aa-software2112/SOEN390_SimpleCamera/wiki/Mockups#burst-shot)
 * [Gridline](https://github.com/aa-software2112/SOEN390_SimpleCamera/wiki/Mockups#gridline)

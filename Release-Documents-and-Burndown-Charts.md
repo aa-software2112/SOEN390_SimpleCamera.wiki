@@ -1,3 +1,5 @@
+A release document will need to be prepared prior to the end of the every release. During the development cycle, all relevant contributions will be logged in the sheet below. This will allow us to generate a burndown chart and help us estimate for future releases.
+
 ## Project Documents
 
 [SOEN 390 Google Drive](https://drive.google.com/drive/folders/1z1v246wCFw_7S0TRhVrc-FCU3CHVVY7p)

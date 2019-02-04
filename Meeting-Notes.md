@@ -20,3 +20,9 @@
 * Need to add Espresso acceptance testing to the project
 * Need to create burndown charts for future sprints
 * Need to shorten CI build time by removing 1 linting stage and release task in the compile stage
+
+# Sprint 2 Meeting 1
+2019-01-30
+* Added features to backlog for future releases. They can be searched using the `backlog` label or [here](https://github.com/aa-software2112/SOEN390_SimpleCamera/wiki/Feature-and-Enhancement-Backlog)
+* Presented Acceptance testing process. It is explained in detail [here](https://github.com/aa-software2112/SOEN390_SimpleCamera/wiki/Acceptance-Tests)
+* Presented burndown charts and time logging. More details [here](https://github.com/aa-software2112/SOEN390_SimpleCamera/wiki/Release-Documents-and-Burndown-Charts)

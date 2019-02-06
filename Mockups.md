@@ -40,4 +40,4 @@
 <img src="https://user-images.githubusercontent.com/35607307/52317613-b88f3a80-298e-11e9-9d54-7ec2745501e5.png" width="350">
 
 * **Left Image:** Grid line button in Settings page.
-* **Right Image:** Gris line applied on MainActivity page.
+* **Right Image:** Grid line applied on MainActivity page.

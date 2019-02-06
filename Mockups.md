@@ -34,6 +34,7 @@
 
 ## Burst-shot
 <img src="https://user-images.githubusercontent.com/22052358/52380646-95bb5f80-2a3c-11e9-9ee9-299c52701197.png" width="350">
+
 ## Grid Line
 
 <img src="https://user-images.githubusercontent.com/35607307/52317656-e2486180-298e-11e9-89c1-e07d84047593.png" width="350">

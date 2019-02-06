@@ -35,7 +35,8 @@
 ## Burst-shot
 <img src="https://user-images.githubusercontent.com/22052358/52380646-95bb5f80-2a3c-11e9-9ee9-299c52701197.png" width="350">
 
-* **Image:** [IN PROGRESS] Altered shutter button in Burst Shot Mode.
+* **Left Image:** [IN PROGRESS] Altered shutter button in Burst Shot Mode.
+* **Right Image:** [IN PROGRESS] Camera blackout indicating a shot has been taken.
 
 ## Grid Line
 

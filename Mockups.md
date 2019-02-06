@@ -35,3 +35,9 @@
 ## Burst-shot
 
 ## Gridline
+
+<img src="https://user-images.githubusercontent.com/35607307/52317656-e2486180-298e-11e9-89c1-e07d84047593.png" width="350">
+<img src="https://user-images.githubusercontent.com/35607307/52317613-b88f3a80-298e-11e9-9d54-7ec2745501e5.png" width="350">
+
+* **Left Image:** Grid line button in Settings page.
+* **Right Image:** Gris line applied on MainActivity page.

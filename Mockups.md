@@ -35,4 +35,3 @@
 ## Burst-shot
 
 ## Gridline
-<img src="https://drive.google.com/open?id=1tlKhnUKugQafagLwqQNeAOi8LqhLvz8W" width="350">

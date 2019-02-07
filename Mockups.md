@@ -31,14 +31,31 @@
 # Sprint 3
 
 ## UI Redesign
+<img width="350" src="https://user-images.githubusercontent.com/25628075/52385623-7af2e600-2a50-11e9-9b4c-062084ecb88e.jpg">
+<img width="350" src="https://user-images.githubusercontent.com/25628075/52385725-e50b8b00-2a50-11e9-95bf-aa680b78263c.jpg">
+
+* **Left Image:** New design includes a top bar of the app's most important features. The UI is cleaner, and features are available at one less click now (right disappearing sidebar removed).
+* **Right Image:** New design does not affect the performance of features that existed prior, such as the countdown timer. Although, the dropdown menu now appears below the countdown icon as opposed to the right.
+
+<img width="350" src="https://user-images.githubusercontent.com/25628075/52386092-73ccd780-2a52-11e9-8e26-e0c65f2d7199.jpg">
+<img width="350" src="https://user-images.githubusercontent.com/25628075/52386084-67e11580-2a52-11e9-90bd-02828633171e.jpg">
+
+* **Left Image:** After a few seconds of no interaction, all buttons in the top bar fade slightly to provide more immersion.
+* **Right Image:** All functionality of the change resolution button (previously in the right side bar) will be placed in the settings activity under advanced settings.
+
+<img width="350" src="https://user-images.githubusercontent.com/25628075/52386238-26049f00-2a53-11e9-99de-f0e5165b3628.jpg">
+<img width="350" src="https://user-images.githubusercontent.com/25628075/52386242-2ac95300-2a53-11e9-9dda-ead412dd84a0.jpg">
+
+* **Left Image:** In landscape mode, all icons rotate accordingly.
+* **Right Image:** In landscape mode, the dropdown menu of the countdown timer appears on the right.
 
 ## Burst-shot
 <img src="https://user-images.githubusercontent.com/22052358/52380646-95bb5f80-2a3c-11e9-9ee9-299c52701197.png" width="350">
 <img width="350" src="https://user-images.githubusercontent.com/22052358/52380984-cfd93100-2a3d-11e9-9ae7-c7dd5c7bfa2a.png">
 
-
 * **Left Image:** [IN PROGRESS] Altered shutter button in Burst Shot Mode.
 * **Right Image:** [IN PROGRESS] Camera blackout indicating a shot has been taken (this will flash very briefly).
+
 
 ## Grid Line
 

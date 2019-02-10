@@ -10,48 +10,48 @@
 
 ## Countdown Timer
 
-<img src="https://user-images.githubusercontent.com/26634887/51547616-ab256c80-1e34-11e9-9c9d-df9df98eab30.jpg" width="350">
-<img src="https://user-images.githubusercontent.com/26634887/51547644-b7a9c500-1e34-11e9-862a-34ddbd87c61f.jpg" width="350">
+<img src="https://user-images.githubusercontent.com/26634887/51547616-ab256c80-1e34-11e9-9c9d-df9df98eab30.jpg" width="350" height="622">
+<img src="https://user-images.githubusercontent.com/26634887/51547644-b7a9c500-1e34-11e9-862a-34ddbd87c61f.jpg" width="350" height="622">
 
 * **Left Image:** Buttons are faded to improve sight for taking picture.
 * **Right Image:** Buttons are clickable.
 
 
 
-<img src="https://user-images.githubusercontent.com/26634887/51791629-09738780-2174-11e9-99fc-81d990fa4e3b.jpg" width="350">
-<img src="https://user-images.githubusercontent.com/26634887/51791715-ec8b8400-2174-11e9-913a-57f8e555c6c2.jpg" width="350">
+<img src="https://user-images.githubusercontent.com/26634887/51791629-09738780-2174-11e9-99fc-81d990fa4e3b.jpg" width="350" height="622">
+<img src="https://user-images.githubusercontent.com/26634887/51791715-ec8b8400-2174-11e9-913a-57f8e555c6c2.jpg" width="350" height="622">
 
 * **Left Image:** Selection of time delay
 * **Right Image:** The time selected is shown before picture is taken.
 
-<img src="https://user-images.githubusercontent.com/26634887/51791626-06789700-2174-11e9-8101-6c00d3fe64c1.jpg" width="350">
+<img src="https://user-images.githubusercontent.com/26634887/51791626-06789700-2174-11e9-8101-6c00d3fe64c1.jpg" width="350" height="622">
 
 * **Image:** 30 sec countdown started. Top image clickable to cancel.
 
 # Sprint 3
 
 ## UI Redesign
-<img width="350" src="https://user-images.githubusercontent.com/26634887/52538471-f7334500-2d40-11e9-9863-10260495589f.jpg">
-<img width="350" src="https://user-images.githubusercontent.com/25628075/52385725-e50b8b00-2a50-11e9-95bf-aa680b78263c.jpg">
+<img width="350" height="622" src="https://user-images.githubusercontent.com/26634887/52538471-f7334500-2d40-11e9-9863-10260495589f.jpg">
+<img width="350" height="622" src="https://user-images.githubusercontent.com/26634887/52538592-737a5800-2d42-11e9-846e-461fbadee267.jpg">
 
 * **Left Image:** New design includes a top bar of the app's most important features. The UI is cleaner, and features are available at one less click now (right disappearing sidebar removed).
 * **Right Image:** New design does not affect the performance of features that existed prior, such as the countdown timer. Although, the dropdown menu now appears below the countdown icon as opposed to the right.
 
-<img width="350" src="https://user-images.githubusercontent.com/26634887/52538470-f6021800-2d40-11e9-876e-15656c37c222.jpg">
-<img width="350" src="https://user-images.githubusercontent.com/25628075/52386084-67e11580-2a52-11e9-90bd-02828633171e.jpg">
+<img width="350" height="622" src="https://user-images.githubusercontent.com/26634887/52538470-f6021800-2d40-11e9-876e-15656c37c222.jpg">
+<img width="350" height="622" src="https://user-images.githubusercontent.com/25628075/52386084-67e11580-2a52-11e9-90bd-02828633171e.jpg">
 
 * **Left Image:** After a few seconds of no interaction, all buttons in the top bar fade slightly to provide more immersion.
 * **Right Image:** All functionality of the change resolution button (previously in the right side bar) will be placed in the settings activity under advanced settings.
 
-<img width="350" src="(https://user-images.githubusercontent.com/26634887/52538469-f4d0eb00-2d40-11e9-9f6e-528f9d5150b6.jpg">
-<img width="350" src="https://user-images.githubusercontent.com/25628075/52386242-2ac95300-2a53-11e9-9dda-ead412dd84a0.jpg">
+<img width="350" height="622" src="https://user-images.githubusercontent.com/26634887/52538469-f4d0eb00-2d40-11e9-9f6e-528f9d5150b6.jpg">
+<img width="350" height="622" src="https://user-images.githubusercontent.com/26634887/52538590-72492b00-2d42-11e9-9cf1-f5607cbc5848.jpg">
 
 * **Left Image:** In landscape mode, all icons rotate accordingly.
 * **Right Image:** In landscape mode, the dropdown menu of the countdown timer appears on the right.
 
 ## Burst-shot
-<img src="https://user-images.githubusercontent.com/22052358/52380646-95bb5f80-2a3c-11e9-9ee9-299c52701197.png" width="350">
-<img width="350" src="https://user-images.githubusercontent.com/22052358/52380984-cfd93100-2a3d-11e9-9ae7-c7dd5c7bfa2a.png">
+<img src="https://user-images.githubusercontent.com/22052358/52380646-95bb5f80-2a3c-11e9-9ee9-299c52701197.png" width="350" height="622">
+<img width="350" height="622" src="https://user-images.githubusercontent.com/22052358/52380984-cfd93100-2a3d-11e9-9ae7-c7dd5c7bfa2a.png">
 
 * **Left Image:** [IN PROGRESS] Altered shutter button in Burst Shot Mode.
 * **Right Image:** [IN PROGRESS] Camera blackout indicating a shot has been taken (this will flash very briefly).
@@ -59,8 +59,8 @@
 
 ## Grid Line
 
-<img src="https://user-images.githubusercontent.com/35607307/52317656-e2486180-298e-11e9-89c1-e07d84047593.png" width="350">
-<img src="https://user-images.githubusercontent.com/35607307/52317613-b88f3a80-298e-11e9-9d54-7ec2745501e5.png" width="350">
+<img src="https://user-images.githubusercontent.com/35607307/52317656-e2486180-298e-11e9-89c1-e07d84047593.png" width="350" height="622">
+<img src="https://user-images.githubusercontent.com/35607307/52317613-b88f3a80-298e-11e9-9d54-7ec2745501e5.png" width="350" height="622">
 
 * **Left Image:** Grid line button in Settings page.
 * **Right Image:** Grid line applied on MainActivity page.

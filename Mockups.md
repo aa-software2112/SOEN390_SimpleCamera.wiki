@@ -31,6 +31,9 @@
 # Sprint 3
 
 ## UI Redesign
+
+The small arrow on the right of the app is used to slide left to view the last image taken, previously done with a button.
+
 <img width="350" height="622" src="https://user-images.githubusercontent.com/26634887/52538471-f7334500-2d40-11e9-9863-10260495589f.jpg">
 <img width="350" height="622" src="https://user-images.githubusercontent.com/26634887/52538592-737a5800-2d42-11e9-846e-461fbadee267.jpg">
 

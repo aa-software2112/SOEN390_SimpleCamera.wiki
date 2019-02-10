@@ -31,19 +31,19 @@
 # Sprint 3
 
 ## UI Redesign
-<img width="350" src="https://user-images.githubusercontent.com/25628075/52385623-7af2e600-2a50-11e9-9b4c-062084ecb88e.jpg">
+<img width="350" src="https://user-images.githubusercontent.com/26634887/52538471-f7334500-2d40-11e9-9863-10260495589f.jpg">
 <img width="350" src="https://user-images.githubusercontent.com/25628075/52385725-e50b8b00-2a50-11e9-95bf-aa680b78263c.jpg">
 
 * **Left Image:** New design includes a top bar of the app's most important features. The UI is cleaner, and features are available at one less click now (right disappearing sidebar removed).
 * **Right Image:** New design does not affect the performance of features that existed prior, such as the countdown timer. Although, the dropdown menu now appears below the countdown icon as opposed to the right.
 
-<img width="350" src="https://user-images.githubusercontent.com/25628075/52386092-73ccd780-2a52-11e9-8e26-e0c65f2d7199.jpg">
+<img width="350" src="https://user-images.githubusercontent.com/26634887/52538470-f6021800-2d40-11e9-876e-15656c37c222.jpg">
 <img width="350" src="https://user-images.githubusercontent.com/25628075/52386084-67e11580-2a52-11e9-90bd-02828633171e.jpg">
 
 * **Left Image:** After a few seconds of no interaction, all buttons in the top bar fade slightly to provide more immersion.
 * **Right Image:** All functionality of the change resolution button (previously in the right side bar) will be placed in the settings activity under advanced settings.
 
-<img width="350" src="https://user-images.githubusercontent.com/25628075/52386238-26049f00-2a53-11e9-99de-f0e5165b3628.jpg">
+<img width="350" src="(https://user-images.githubusercontent.com/26634887/52538469-f4d0eb00-2d40-11e9-9f6e-528f9d5150b6.jpg">
 <img width="350" src="https://user-images.githubusercontent.com/25628075/52386242-2ac95300-2a53-11e9-9dda-ead412dd84a0.jpg">
 
 * **Left Image:** In landscape mode, all icons rotate accordingly.

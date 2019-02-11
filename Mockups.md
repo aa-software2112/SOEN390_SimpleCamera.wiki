@@ -56,8 +56,8 @@ The small arrow on the right of the app is used to slide left to view the last i
 <img src="https://user-images.githubusercontent.com/22052358/52380646-95bb5f80-2a3c-11e9-9ee9-299c52701197.png" width="350" height="622">
 <img width="350" height="622" src="https://user-images.githubusercontent.com/22052358/52380984-cfd93100-2a3d-11e9-9ae7-c7dd5c7bfa2a.png">
 
-* **Left Image:** [IN PROGRESS] Altered shutter button in Burst Shot Mode.
-* **Right Image:** [IN PROGRESS] Camera blackout indicating a shot has been taken (this will flash very briefly).
+* **Left Image:** Altered shutter button in Burst Shot Mode.
+* **Right Image:** Camera blackout indicating a shot has been taken (this will flash very briefly).
 
 
 ## Grid Line

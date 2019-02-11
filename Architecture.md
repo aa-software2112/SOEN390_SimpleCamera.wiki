@@ -13,23 +13,28 @@ The Class Diagram provides a detailed look at the important classes in our appli
 
 
 ## Class Diagrams
+The class diagrams are updated when important changes are made, e.g. adding methods or classes. This is usually the case when a new feature is implemented.
 
-### Activities v1.0.0
-![activities](https://user-images.githubusercontent.com/17257425/51503438-090c7280-1da9-11e9-916d-1baf5c3ee223.png)
+### Activities
+[v1.0.0](https://user-images.githubusercontent.com/17257425/51503438-090c7280-1da9-11e9-916d-1baf5c3ee223.png)  
+[v1.1.0](https://user-images.githubusercontent.com/17257425/52544380-a3475100-2d7e-11e9-9f70-6022e9fb9bba.png)
 
-### Receivers v1.0.0
-![receivers](https://user-images.githubusercontent.com/17257425/51503449-1295da80-1da9-11e9-8c58-38b52f2203bb.png)
 
-### Views v1.0.0
-![views](https://user-images.githubusercontent.com/17257425/51503450-1295da80-1da9-11e9-9c49-cdaa8ff189bc.png)
+### Receivers
+[v1.0.0](https://user-images.githubusercontent.com/17257425/51503449-1295da80-1da9-11e9-8c58-38b52f2203bb.png)
 
-### Models v1.0.0
-![models](https://user-images.githubusercontent.com/17257425/51503448-11fd4400-1da9-11e9-8044-48d214525a2c.png)
+### Views
+[v1.0.0](https://user-images.githubusercontent.com/17257425/51503450-1295da80-1da9-11e9-9c49-cdaa8ff189bc.png)
 
-### Implementations v1.0.0
-![implementations](https://user-images.githubusercontent.com/17257425/51503446-11fd4400-1da9-11e9-97d5-32f42001aa72.png)
+### Models
+[v1.0.0](https://user-images.githubusercontent.com/17257425/51503448-11fd4400-1da9-11e9-8044-48d214525a2c.png)
 
-### Helpers v1.0.0
-![helpers](https://user-images.githubusercontent.com/17257425/51503444-11fd4400-1da9-11e9-8616-b9a4ec08eadd.png)
+### Implementations
+[v1.0.0](https://user-images.githubusercontent.com/17257425/51503446-11fd4400-1da9-11e9-97d5-32f42001aa72.png)
+
+### Helpers
+[v1.0.0](https://user-images.githubusercontent.com/17257425/51503444-11fd4400-1da9-11e9-8616-b9a4ec08eadd.png)
+![helpers](https://user-images.githubusercontent.com/17257425/52544594-ad1d8400-2d7f-11e9-8b8f-391f6af8943f.png)
+
 
 

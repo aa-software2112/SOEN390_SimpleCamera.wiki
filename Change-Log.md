@@ -36,4 +36,7 @@
  27/1/19
 * Added unit tests to ensure it is functioning in the Travis build [[issue #12]](https://github.com/aa-software2112/SOEN390_SimpleCamera/issues/12)
 
+## **Version 1.1.0** [[PR #52]](https://github.com/aa-software2112/SOEN390_SimpleCamera/pull/52)
+07/02/19
+* Completed the implementation of the Capture Time Delay feature. [[issue #20]](https://github.com/aa-software2112/SOEN390_SimpleCamera/issues/20)
 

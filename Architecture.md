@@ -1,3 +1,12 @@
+# Table of Contents
+
+* [Architecture Layer Diagram](https://github.com/aa-software2112/SOEN390_SimpleCamera/wiki/Architecture#development-view-41-architectural-view-model)
+* [Activities](https://github.com/aa-software2112/SOEN390_SimpleCamera/wiki/Architecture#activities)
+* [Receivers](https://github.com/aa-software2112/SOEN390_SimpleCamera/wiki/Architecture#receivers)
+* [Views](https://github.com/aa-software2112/SOEN390_SimpleCamera/wiki/Architecture#views)
+* [Implementations](https://github.com/aa-software2112/SOEN390_SimpleCamera/wiki/Architecture#implementations)
+* [Helpers](https://github.com/aa-software2112/SOEN390_SimpleCamera/wiki/Architecture#helpers)
+
 The following includes the architecture recovered from the Simple Camera Android application as well as the changes made to the architecture by our team.
 
 The Architectural Layer Diagram gives a high level understanding of the dependencies between different modules in our application. In this diagram, layers are concerned with the logical division of components and functionality. Modules import other modules located in a layer below theirs.

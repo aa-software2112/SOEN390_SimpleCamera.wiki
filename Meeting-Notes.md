@@ -26,3 +26,8 @@
 * Added features to backlog for future releases. They can be searched using the `backlog` label or [here](https://github.com/aa-software2112/SOEN390_SimpleCamera/wiki/Feature-and-Enhancement-Backlog)
 * Presented Acceptance testing process. It is explained in detail [here](https://github.com/aa-software2112/SOEN390_SimpleCamera/wiki/Acceptance-Tests)
 * Presented burndown charts and time logging. More details [here](https://github.com/aa-software2112/SOEN390_SimpleCamera/wiki/Release-Documents-and-Burndown-Charts)
+
+# Sprint 2 Meeting 2
+2019-02-06
+* Created tasks for sprint 3 stories
+* Assigned team members to tasks

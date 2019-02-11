@@ -9,7 +9,8 @@ The Class Diagram provides a detailed look at the important classes in our appli
 
 ![architectural_layers](https://user-images.githubusercontent.com/21287072/51492723-cdf64900-1d80-11e9-8ed7-0bc0dedbe744.png)
 
-**Note:** MainActivity class imports the CameraPreview and vice-versa. Both class depend on each other which is an unusual design decision because CameraPreview cannot be reused in another app. This therefore violates the above dependency hierarchy, but can be noted as an exception.
+<!-- **Note:** MainActivity class imports the CameraPreview and vice-versa. Both class depend on each other which is an unusual design decision because CameraPreview cannot be reused in another app. This therefore violates the above dependency hierarchy, but can be noted as an exception.
+-->
 
 
 ## Class Diagrams

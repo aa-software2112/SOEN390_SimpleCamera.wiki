@@ -38,5 +38,8 @@
 
 ## **Version 1.1.0** [[PR #52]](https://github.com/aa-software2112/SOEN390_SimpleCamera/pull/52)
 07/02/19
-* Completed the implementation of the Capture Time Delay feature. [[issue #20]](https://github.com/aa-software2112/SOEN390_SimpleCamera/issues/20)
+* Completed the implementation of the Countdown Timer feature. [[issue #20]](https://github.com/aa-software2112/SOEN390_SimpleCamera/issues/20)
 
+## **Version 1.1.1** [[PR #56]](https://github.com/aa-software2112/SOEN390_SimpleCamera/pull/56)
+10/02/19
+* Successfully tested the functionality of the Countdown Timer feature. [[issue #20]](https://github.com/aa-software2112/SOEN390_SimpleCamera/issues/201)

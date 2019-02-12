@@ -43,3 +43,7 @@
 ## **Version 1.1.1** [[PR #56]](https://github.com/aa-software2112/SOEN390_SimpleCamera/pull/56)
 10/02/19
 * Successfully tested the functionality of the Countdown Timer feature. [[issue #20]](https://github.com/aa-software2112/SOEN390_SimpleCamera/issues/20)
+
+## **Version 1.1.2** [[PR #70]](https://github.com/aa-software2112/SOEN390_SimpleCamera/pull/70)
+10/02/19
+* Added Unit Testing for the Countdown Timer feature. [[issue #18]](https://github.com/aa-software2112/SOEN390_SimpleCamera/issues/20)

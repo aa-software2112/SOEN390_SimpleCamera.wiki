@@ -10,11 +10,11 @@ A release document will need to be prepared prior to the end of the every releas
 
 ## Release 2
 
-### **Sprint 3 Burndown Chart**
-
 [Release 2 Submission Document](https://docs.google.com/document/d/1kKQ5DD2e5fYYEbMioqeiPqb0bODXUapsuzM0E1FZmKs/edit)
 
 [Release 2 Grading Scheme](https://docs.google.com/spreadsheets/d/1zIEfhJpI4tgAChyDZg2QMJcFu0lSLdE7bPWizIyAnXk/edit?usp=drive_web&ouid=111941182143072512528)
+
+### **Sprint 3 Burndown Chart**
 
 ![Sprint 2 Burndown Chart](https://docs.google.com/spreadsheets/d/e/2PACX-1vS3irqlI8x5b4N2yeVwZQ57ZZFRQtqlnhoHNFWOTdviTXQ1CAWL7Yndd6ggRWs4SOTqIvzFovX-dZ17/pubchart?oid=257678729&format=image)
 

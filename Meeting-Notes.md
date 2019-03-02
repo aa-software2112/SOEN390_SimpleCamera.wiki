@@ -31,3 +31,8 @@
 2019-02-06
 * Created tasks for sprint 3 stories
 * Assigned team members to tasks
+
+# Sprint 3 Meeting 1
+2019-02-20
+* Created tasks for sprint 4 stories
+* Assigned team members to tasks

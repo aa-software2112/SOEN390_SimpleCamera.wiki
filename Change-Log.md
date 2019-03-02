@@ -47,3 +47,23 @@
 ## **Version 1.1.2** [[PR #70]](https://github.com/aa-software2112/SOEN390_SimpleCamera/pull/70)
 10/02/19
 * Added Unit Testing for the Countdown Timer feature. [[issue #18]](https://github.com/aa-software2112/SOEN390_SimpleCamera/issues/20)
+
+## **Version 2.0.0** [[PR #73]](https://github.com/aa-software2112/SOEN390_SimpleCamera/pull/73)
+21/02/19
+* Added burst-shot feature to the application. [[issue #39]](https://github.com/aa-software2112/SOEN390_SimpleCamera/issues/39)
+
+## **Version 2.0.1** [[PR #74]](https://github.com/aa-software2112/SOEN390_SimpleCamera/pull/74)
+23/02/19
+* Added test coverage to the build. [[issue #53]](https://github.com/aa-software2112/SOEN390_SimpleCamera/issues/53)
+
+## **Version 2.1.0** [[PR #75]](https://github.com/aa-software2112/SOEN390_SimpleCamera/pull/75)
+26/02/19
+* Redesigned Simple Camera's UI. [[issue #44]](https://github.com/aa-software2112/SOEN390_SimpleCamera/issues/44)
+
+## **Version 2.1.1** [[PR #77]](https://github.com/aa-software2112/SOEN390_SimpleCamera/pull/77)
+27/02/19
+* Addressed the following bug: starting and cancelling a countdown immediately starts burst mode and won't leave. [[issue #76]](https://github.com/aa-software2112/SOEN390_SimpleCamera/issues/76)
+
+## **Version 2.2.0** [[PR #79]](https://github.com/aa-software2112/SOEN390_SimpleCamera/pull/79)
+27/02/19
+* Added Gridline feature to the application [[issue #45]](https://github.com/aa-software2112/SOEN390_SimpleCamera/issues/45)

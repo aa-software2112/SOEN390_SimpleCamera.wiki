@@ -5,6 +5,8 @@
 * [UI Redesign](https://github.com/aa-software2112/SOEN390_SimpleCamera/wiki/Mockups#ui-redesign)
 * [Burst-shot](https://github.com/aa-software2112/SOEN390_SimpleCamera/wiki/Mockups#burst-shot)
 * [Grid Line](https://github.com/aa-software2112/SOEN390_SimpleCamera/wiki/Mockups#gridline)
+### [Sprint 4](https://github.com/aa-software2112/SOEN390_SimpleCamera/wiki/Mockups#sprint-4)
+* [GPS Location Stamp](https://github.com/aa-software2112/SOEN390_SimpleCamera/wiki/Mockups#gps-location-stamp)
 
 # Sprint 2
 
@@ -67,3 +69,7 @@ The small arrow on the right of the app is used to slide left to view the last i
 
 * **Left Image:** Grid line button in Settings page.
 * **Right Image:** Grid line applied on MainActivity page.
+
+# Sprint 4
+
+## GPS Location Stamp

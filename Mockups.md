@@ -82,3 +82,10 @@ The small arrow on the right of the app is used to slide left to view the last i
 <img src="https://user-images.githubusercontent.com/22150653/53688814-bd3dd900-3d17-11e9-882b-c8d1f0077ee5.jpg" width="622" height="350">
 
 * The image above demonstrates the GPS location stamp overlay on a horizontally-taken photo.
+
+## Camera Filters
+
+<img src="https://user-images.githubusercontent.com/17257425/53702364-1a976000-3dd4-11e9-83e4-d56581b4de5d.png" width="350" height="622">
+
+* Users may swipe up to display this horizontal scrolling bar to select different filters, and swipe down to hide it.
+

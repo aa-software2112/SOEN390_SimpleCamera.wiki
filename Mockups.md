@@ -75,3 +75,4 @@ The small arrow on the right of the app is used to slide left to view the last i
 ## GPS Location Stamp
 <img src="https://user-images.githubusercontent.com/22150653/53688814-bd3dd900-3d17-11e9-882b-c8d1f0077ee5.jpg" width="622" height="350">
 <img src="https://user-images.githubusercontent.com/22150653/53688815-c75fd780-3d17-11e9-9b52-aff6ef16a2c5.png" width="350" height="622">
+<img src="https://user-images.githubusercontent.com/22150653/53689596-650ed300-3d27-11e9-8740-291ae430a894.jpg" width="350" height="622">

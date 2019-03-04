@@ -7,7 +7,7 @@
 * [Grid Line](https://github.com/aa-software2112/SOEN390_SimpleCamera/wiki/Mockups#gridline)
 ### [Sprint 4](https://github.com/aa-software2112/SOEN390_SimpleCamera/wiki/Mockups#sprint-4-1)
 * [GPS Location Stamp](https://github.com/aa-software2112/SOEN390_SimpleCamera/wiki/Mockups#gps-location-stamp)
-
+* [Filters](https://github.com/aa-software2112/SOEN390_SimpleCamera/wiki/Mockups#camera-filters)
 # Sprint 2
 
 ## Countdown Timer

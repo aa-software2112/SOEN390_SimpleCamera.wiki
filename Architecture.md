@@ -24,7 +24,7 @@ The Class Diagram provides a detailed look at the important classes in our appli
 
 
 ## Class Diagrams
-The class diagrams are updated when important changes are made, e.g. adding methods or classes. This is usually the case when a new feature is implemented. Refer to the [change log](https://github.com/aa-software2112/SOEN390_SimpleCamera/wiki/Change-Log).
+The class diagrams are updated when important changes are made, e.g. adding methods or classes. This is usually the case when new features are implemented in each sprint. We only update the diagrams where changes were made with respect to the previous version. Refer to the [change log](https://github.com/aa-software2112/SOEN390_SimpleCamera/wiki/Change-Log).
 
 ### Activities
 [v1.0.0](https://user-images.githubusercontent.com/17257425/51503438-090c7280-1da9-11e9-916d-1baf5c3ee223.png)  

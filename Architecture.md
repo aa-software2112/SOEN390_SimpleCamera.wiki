@@ -29,7 +29,8 @@ The class diagrams are updated when important changes are made, e.g. adding meth
 ### Activities
 [v1.0.0](https://user-images.githubusercontent.com/17257425/51503438-090c7280-1da9-11e9-916d-1baf5c3ee223.png)  
 [v1.1.0](https://user-images.githubusercontent.com/17257425/52544380-a3475100-2d7e-11e9-9f70-6022e9fb9bba.png)  
-[v2.1.0](https://user-images.githubusercontent.com/17257425/53916533-5cbcdd80-4030-11e9-941c-9b2e459e7d51.png)
+[v2.1.0](https://user-images.githubusercontent.com/17257425/53917281-2f712f00-4032-11e9-8db4-28588e0a3e66.png)  
+
 
 
 

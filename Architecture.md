@@ -28,7 +28,7 @@ The class diagrams are updated when important changes are made, e.g. adding meth
 
 ### Activities
 [v1.0.0](https://user-images.githubusercontent.com/17257425/51503438-090c7280-1da9-11e9-916d-1baf5c3ee223.png)  
-[v1.1.0](https://user-images.githubusercontent.com/17257425/52544380-a3475100-2d7e-11e9-9f70-6022e9fb9bba.png) 
+[v1.1.0](https://user-images.githubusercontent.com/17257425/52544380-a3475100-2d7e-11e9-9f70-6022e9fb9bba.png)  
 [v2.1.0](https://user-images.githubusercontent.com/17257425/53916533-5cbcdd80-4030-11e9-941c-9b2e459e7d51.png)
 
 
@@ -43,12 +43,12 @@ The class diagrams are updated when important changes are made, e.g. adding meth
 [v1.0.0](https://user-images.githubusercontent.com/17257425/51503448-11fd4400-1da9-11e9-8044-48d214525a2c.png)
 
 ### Implementations
-[v1.0.0](https://user-images.githubusercontent.com/17257425/51503446-11fd4400-1da9-11e9-97d5-32f42001aa72.png) 
+[v1.0.0](https://user-images.githubusercontent.com/17257425/51503446-11fd4400-1da9-11e9-97d5-32f42001aa72.png)  
 [v2.1.0](https://user-images.githubusercontent.com/17257425/53916745-ec628c00-4030-11e9-8bdc-8920c83dc6ff.png)
 
 ### Helpers
 [v1.0.0](https://user-images.githubusercontent.com/17257425/51503444-11fd4400-1da9-11e9-8616-b9a4ec08eadd.png)  
-[v1.1.0](https://user-images.githubusercontent.com/17257425/52544594-ad1d8400-2d7f-11e9-8b8f-391f6af8943f.png) 
+[v1.1.0](https://user-images.githubusercontent.com/17257425/52544594-ad1d8400-2d7f-11e9-8b8f-391f6af8943f.png)  
 [v2.1.0](https://user-images.githubusercontent.com/17257425/53916872-42373400-4031-11e9-8b67-304cf341b54c.png) 
 
 

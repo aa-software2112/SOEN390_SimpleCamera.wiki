@@ -67,3 +67,15 @@
 ## **Version 2.2.0** [[PR #79]](https://github.com/aa-software2112/SOEN390_SimpleCamera/pull/79)
 27/02/19
 * Added Gridline feature to the application [[issue #45]](https://github.com/aa-software2112/SOEN390_SimpleCamera/issues/45)
+
+## **Version 2.3.0** [[PR #80]](https://github.com/aa-software2112/SOEN390_SimpleCamera/pull/80)
+03/03/19
+* Acceptance tests for Grid Line feature[[issue #69]](https://github.com/aa-software2112/SOEN390_SimpleCamera/issues/69)
+
+## **Version 2.4.0** [[PR #85]](https://github.com/aa-software2112/SOEN390_SimpleCamera/pull/85)
+27/02/19
+* Burst-shot mode: Develop unit tests  [[issue #64]](https://github.com/aa-software2112/SOEN390_SimpleCamera/issues/64)
+
+## **Version 2.5.0** [[PR #87]](https://github.com/aa-software2112/SOEN390_SimpleCamera/pull/87)
+27/02/19
+* Burst-shot mode: Acceptance Tests [[issue #61]](https://github.com/aa-software2112/SOEN390_SimpleCamera/issues/61)

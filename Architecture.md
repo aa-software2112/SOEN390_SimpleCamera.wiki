@@ -45,7 +45,7 @@ The class diagrams are updated when important changes are made, e.g. adding meth
 
 ### Implementations
 [v1.0.0](https://user-images.githubusercontent.com/17257425/51503446-11fd4400-1da9-11e9-97d5-32f42001aa72.png)  
-[v2.1.0](https://user-images.githubusercontent.com/17257425/53916745-ec628c00-4030-11e9-8bdc-8920c83dc6ff.png)
+[v2.1.0](https://user-images.githubusercontent.com/17257425/53917386-61829100-4032-11e9-9d43-225d2a5f7162.png)  
 
 ### Helpers
 [v1.0.0](https://user-images.githubusercontent.com/17257425/51503444-11fd4400-1da9-11e9-8616-b9a4ec08eadd.png)  

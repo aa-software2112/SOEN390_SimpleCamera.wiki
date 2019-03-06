@@ -36,3 +36,9 @@
 2019-02-20
 * Created tasks for sprint 4 stories
 * Assigned team members to tasks
+
+# Sprint 4 Meeting 1
+2019-03-06
+* Reviewed Release 1 grading
+* Decided on release meeting time
+* Made tasks for Sprint 4 stories

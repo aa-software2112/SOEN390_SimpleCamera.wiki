@@ -42,3 +42,8 @@
 * Reviewed Release 1 grading
 * Decided on release meeting time
 * Made tasks for Sprint 4 stories
+
+# Sprint 4 Meeting 2
+2019-03-13
+* Planned tasks and features for sprint 5
+* Created a new feature for sprint 5: QR code [#100](https://github.com/aa-software2112/SOEN390_SimpleCamera/issues/100)

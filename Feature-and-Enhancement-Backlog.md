@@ -1,6 +1,5 @@
 ## Backlog
 
-* Send last photo/video to a contact from within the app [#43](https://github.com/aa-software2112/SOEN390_SimpleCamera/issues/43)
 * Adjust brightness and exposure of camera (real-time) [#37](https://github.com/aa-software2112/SOEN390_SimpleCamera/issues/37)
 * Red eye remover after photo is taken [#36](https://github.com/aa-software2112/SOEN390_SimpleCamera/issues/36)
 
@@ -16,3 +15,5 @@
 
 * Display the amount of space left on disk [#46](https://github.com/aa-software2112/SOEN390_SimpleCamera/issues/46)
 * QR Code Scanner [#100](https://github.com/aa-software2112/SOEN390_SimpleCamera/issues/100)
+* Sharing the latest photo/video taken [#43](https://github.com/aa-software2112/SOEN390_SimpleCamera/issues/43)
+* Adding a caption to the latest photo/video [#119](https://github.com/aa-software2112/SOEN390_SimpleCamera/issues/119)

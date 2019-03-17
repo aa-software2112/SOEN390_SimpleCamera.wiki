@@ -8,6 +8,8 @@
 ### [Sprint 4](https://github.com/aa-software2112/SOEN390_SimpleCamera/wiki/Mockups#sprint-4-1)
 * [GPS Location Stamp](https://github.com/aa-software2112/SOEN390_SimpleCamera/wiki/Mockups#gps-location-stamp)
 * [Camera Filters](https://github.com/aa-software2112/SOEN390_SimpleCamera/wiki/Mockups#camera-filters)
+### [Sprint 5](https://github.com/aa-software2112/SOEN390_SimpleCamera/wiki/Mockups#sprint-5-1)
+* [QR Code Scan](https://github.com/aa-software2112/SOEN390_SimpleCamera/wiki/Mockups#qr-code-scan)
 # Sprint 2
 
 ## Countdown Timer
@@ -89,3 +91,8 @@ The small arrow on the right of the app is used to slide left to view the last i
 
 * Users may swipe up to display this horizontal scrolling bar to select different filters, and swipe down to hide it.
 
+# Sprint 5
+
+##QR Code Scan
+<img src="https://user-images.githubusercontent.com/26634887/54499701-18acc100-48eb-11e9-8a41-3bfeb19f8284.png" width="350" height="622">
+<img src="https://user-images.githubusercontent.com/26634887/54499702-19ddee00-48eb-11e9-9eff-a10fc2353b35.png" width="350" height="622">

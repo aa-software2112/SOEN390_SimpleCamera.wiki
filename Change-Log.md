@@ -5,6 +5,8 @@
 
 ***
 
+# Release 1
+
 ## **Version 1.0.1** [[PR #1](https://github.com/aa-software2112/SOEN390_SimpleCamera/pull/1)]
  08/01/19
 * Fixed issues related to string files
@@ -47,6 +49,8 @@
 ## **Version 1.1.2** [[PR #70]](https://github.com/aa-software2112/SOEN390_SimpleCamera/pull/70)
 10/02/19
 * Added Unit Testing for the Countdown Timer feature. [[issue #18]](https://github.com/aa-software2112/SOEN390_SimpleCamera/issues/20)
+
+# Release 2
 
 ## **Version 2.0.0** [[PR #73]](https://github.com/aa-software2112/SOEN390_SimpleCamera/pull/73)
 21/02/19

@@ -24,13 +24,15 @@ The Class Diagram provides a detailed look at the important classes in our appli
 
 
 ## Class Diagrams
-The class diagrams are updated when important changes are made, e.g. adding methods or classes. This is usually the case when new features are implemented in each sprint. We only update the diagrams where changes were made with respect to the previous version. Refer to the [change log](https://github.com/aa-software2112/SOEN390_SimpleCamera/wiki/Change-Log).
+The class diagrams are updated when important changes are made, e.g. adding methods or classes. This is usually the case when new features are implemented in each sprint. **We only update the diagrams where changes were made with respect to the previous version**. Refer to the [change log](https://github.com/aa-software2112/SOEN390_SimpleCamera/wiki/Change-Log).
 
 ### Activities
-[v1.0.0](https://user-images.githubusercontent.com/17257425/51503438-090c7280-1da9-11e9-916d-1baf5c3ee223.png)  
-[v1.1.0](https://user-images.githubusercontent.com/17257425/52544380-a3475100-2d7e-11e9-9f70-6022e9fb9bba.png)  
-[v2.1.0](https://user-images.githubusercontent.com/17257425/53917281-2f712f00-4032-11e9-8db4-28588e0a3e66.png)  
-
+| Class Diagram Link | Main feature(s) added |
+| ------- | --------------------- |
+| [v1.0.0](https://user-images.githubusercontent.com/17257425/51503438-090c7280-1da9-11e9-916d-1baf5c3ee223.png) | Initial architecture | 
+| [v1.1.0](https://user-images.githubusercontent.com/17257425/52544380-a3475100-2d7e-11e9-9f70-6022e9fb9bba.png) | Countdown timer |
+| [v2.1.0](https://user-images.githubusercontent.com/17257425/53917281-2f712f00-4032-11e9-8db4-28588e0a3e66.png) | Burstshot, Gridline, UI redesign |
+| [v2.2.0](https://user-images.githubusercontent.com/17257425/54538601-ea6ec600-496a-11e9-9a66-9473d74d4d7f.png) | Camera filters, GPS tag |
 
 
 

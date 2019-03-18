@@ -24,7 +24,7 @@ The Class Diagram provides a detailed look at the important classes in our appli
 
 
 ## Class Diagrams
-The class diagrams are updated when important changes are made, e.g. adding methods or classes. This is usually the case when new features are implemented in each sprint. **We only update the diagrams where changes were made with respect to the previous version**. Refer to the [change log](https://github.com/aa-software2112/SOEN390_SimpleCamera/wiki/Change-Log).
+The class diagrams are updated when important changes are made, e.g. adding methods or classes. This is usually the case when new features are implemented in each sprint. **We only update the diagrams where changes were made with respect to the previous version (e.g. no changes were made to the Receivers package in Sprint 1, so we did not update it)**. Refer to the [change log](https://github.com/aa-software2112/SOEN390_SimpleCamera/wiki/Change-Log).
 
 ### Activities
 | Class Diagram Link | Main feature(s) added |
@@ -37,22 +37,35 @@ The class diagrams are updated when important changes are made, e.g. adding meth
 
 
 ### Receivers
-[v1.0.0](https://user-images.githubusercontent.com/17257425/51503449-1295da80-1da9-11e9-8c58-38b52f2203bb.png)
+| Class Diagram Link | Main feature(s) added |
+| ------- | --------------------- |
+| [v1.0.0](https://user-images.githubusercontent.com/17257425/51503449-1295da80-1da9-11e9-8c58-38b52f2203bb.png) | Initial architecture |
 
 ### Views
-[v1.0.0](https://user-images.githubusercontent.com/17257425/51503450-1295da80-1da9-11e9-9c49-cdaa8ff189bc.png)
+| Class Diagram Link | Main feature(s) added |
+| ------- | --------------------- |
+| [v1.0.0](https://user-images.githubusercontent.com/17257425/51503450-1295da80-1da9-11e9-9c49-cdaa8ff189bc.png) | Initial architecture |
+| [v2.2.0](https://user-images.githubusercontent.com/17257425/54539066-d7102a80-496b-11e9-9bfb-4fd347b0c628.png) | Camera filters, GPS tag |
+
 
 ### Models
-[v1.0.0](https://user-images.githubusercontent.com/17257425/51503448-11fd4400-1da9-11e9-8044-48d214525a2c.png)
+| Class Diagram Link | Main feature(s) added |
+| ------- | --------------------- |
+| [v1.0.0](https://user-images.githubusercontent.com/17257425/51503448-11fd4400-1da9-11e9-8044-48d214525a2c.png) | Initial architecture |
 
 ### Implementations
-[v1.0.0](https://user-images.githubusercontent.com/17257425/51503446-11fd4400-1da9-11e9-97d5-32f42001aa72.png)  
-[v2.1.0](https://user-images.githubusercontent.com/17257425/53917386-61829100-4032-11e9-9d43-225d2a5f7162.png)  
+| Class Diagram Link | Main feature(s) added |
+| ------- | --------------------- |
+| [v1.0.0](https://user-images.githubusercontent.com/17257425/51503446-11fd4400-1da9-11e9-97d5-32f42001aa72.png) | Initial architecture |  
+| [v2.1.0](https://user-images.githubusercontent.com/17257425/53917386-61829100-4032-11e9-9d43-225d2a5f7162.png) | Burstshot, Gridline, UI redesign | 
 
 ### Helpers
-[v1.0.0](https://user-images.githubusercontent.com/17257425/51503444-11fd4400-1da9-11e9-8616-b9a4ec08eadd.png)  
-[v1.1.0](https://user-images.githubusercontent.com/17257425/52544594-ad1d8400-2d7f-11e9-8b8f-391f6af8943f.png)  
-[v2.1.0](https://user-images.githubusercontent.com/17257425/53916872-42373400-4031-11e9-8b67-304cf341b54c.png) 
+| Class Diagram Link | Main feature(s) added |
+| ------- | --------------------- |
+| [v1.0.0](https://user-images.githubusercontent.com/17257425/51503444-11fd4400-1da9-11e9-8616-b9a4ec08eadd.png) | Initial architecture | 
+| [v1.1.0](https://user-images.githubusercontent.com/17257425/52544594-ad1d8400-2d7f-11e9-8b8f-391f6af8943f.png) | Countdown timer |
+| [v2.1.0](https://user-images.githubusercontent.com/17257425/53916872-42373400-4031-11e9-8b67-304cf341b54c.png) | Burstshot, Gridline, UI redesign |
+| [v2.2.0](https://user-images.githubusercontent.com/17257425/54539519-a8468400-496c-11e9-807e-c7a737c7abe3.png) | Camera filters, GPS tag |
 
 
 

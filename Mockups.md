@@ -98,5 +98,8 @@ The small arrow on the right of the app is used to slide left to view the last i
 <img src="https://user-images.githubusercontent.com/26634887/54499701-18acc100-48eb-11e9-8a41-3bfeb19f8284.png" width="350" height="622">
 <img src="https://user-images.githubusercontent.com/26634887/54499702-19ddee00-48eb-11e9-9eff-a10fc2353b35.png" width="350" height="622">
 
+## Remaining Disk Space
+![image](https://user-images.githubusercontent.com/22052358/54501555-5cf48d00-48fc-11e9-8775-7218fec87a2a.png)
+
 * Clicking on the visual QR code on the screen of the camera will automatically make the camera check and scan for a QR Code.
 * It will ask the user to continue to the link or to cancel. Preventing from directly switch from the camera to the link.

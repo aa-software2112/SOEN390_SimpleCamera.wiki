@@ -79,3 +79,11 @@
 ## **Version 2.2.3** [[PR #87]](https://github.com/aa-software2112/SOEN390_SimpleCamera/pull/87)
 27/02/19
 * Burst-shot mode: Acceptance Tests [[issue #61]](https://github.com/aa-software2112/SOEN390_SimpleCamera/issues/61)
+
+## **Version 2.2.6** [[PR #131]](https://github.com/aa-software2112/SOEN390_SimpleCamera/pull/131)
+18/03/19
+* Jacoco/display coverage on console [[issue #132]](https://github.com/aa-software2112/SOEN390_SimpleCamera/issues/132)
+
+## **Version 2.2.7** [[PR #133]](https://github.com/aa-software2112/SOEN390_SimpleCamera/pull/133)
+18/03/19
+* GPS feature: Unit Tests [[issue #96]](https://github.com/aa-software2112/SOEN390_SimpleCamera/issues/96)

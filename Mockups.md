@@ -10,6 +10,7 @@
 * [Camera Filters](https://github.com/aa-software2112/SOEN390_SimpleCamera/wiki/Mockups#camera-filters)
 ### [Sprint 5](https://github.com/aa-software2112/SOEN390_SimpleCamera/wiki/Mockups#sprint-5-1)
 * [QR Code Scan](https://github.com/aa-software2112/SOEN390_SimpleCamera/wiki/Mockups#qr-code-scan)
+* [Remaining Disk Space](https://github.com/aa-software2112/SOEN390_SimpleCamera/wiki/Mockups#remaining-disk-space)
 # Sprint 2
 
 ## Countdown Timer
@@ -99,7 +100,7 @@ The small arrow on the right of the app is used to slide left to view the last i
 <img src="https://user-images.githubusercontent.com/26634887/54499702-19ddee00-48eb-11e9-9eff-a10fc2353b35.png" width="350" height="622">
 
 ## Remaining Disk Space
-![image](https://user-images.githubusercontent.com/22052358/54501601-975e2a00-48fc-11e9-9631-59a4f0fc75f6.png)
+<img src="https://user-images.githubusercontent.com/22052358/54501601-975e2a00-48fc-11e9-9631-59a4f0fc75f6.png" width="350" height="622">
 
 
 * Clicking on the visual QR code on the screen of the camera will automatically make the camera check and scan for a QR Code.

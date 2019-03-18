@@ -84,18 +84,18 @@
 27/02/19
 * Burst-shot mode: Acceptance Tests [[issue #61]](https://github.com/aa-software2112/SOEN390_SimpleCamera/issues/61)
 
-## **Version 2.2.4** [[PR #117]](https://github.com/aa-software2112/SOEN390_SimpleCamera/pull/117)
+## **Version 2.3.0** [[PR #117]](https://github.com/aa-software2112/SOEN390_SimpleCamera/pull/117)
 17/03/19
 * Camera Filter: Back end [[issue #91]](https://github.com/aa-software2112/SOEN390_SimpleCamera/issues/91)
 
-## **Version 2.2.5** [[PR #118]](https://github.com/aa-software2112/SOEN390_SimpleCamera/pull/118)
+## **Version 2.4.0** [[PR #118]](https://github.com/aa-software2112/SOEN390_SimpleCamera/pull/118)
 17/03/19
 * GPS Stamp: Back end [[issue #95]](https://github.com/aa-software2112/SOEN390_SimpleCamera/issues/95)
 
-## **Version 2.2.6** [[PR #131]](https://github.com/aa-software2112/SOEN390_SimpleCamera/pull/131)
+## **Version 2.4.1** [[PR #131]](https://github.com/aa-software2112/SOEN390_SimpleCamera/pull/131)
 18/03/19
 * Jacoco/display coverage on console [[issue #132]](https://github.com/aa-software2112/SOEN390_SimpleCamera/issues/132)
 
-## **Version 2.2.7** [[PR #133]](https://github.com/aa-software2112/SOEN390_SimpleCamera/pull/133)
+## **Version 2.4.2** [[PR #133]](https://github.com/aa-software2112/SOEN390_SimpleCamera/pull/133)
 18/03/19
 * GPS feature: Unit Tests [[issue #96]](https://github.com/aa-software2112/SOEN390_SimpleCamera/issues/96)

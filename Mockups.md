@@ -104,3 +104,4 @@ The small arrow on the right of the app is used to slide left to view the last i
 
 ## Remaining Disk Space
 <img src="https://user-images.githubusercontent.com/22052358/54501601-975e2a00-48fc-11e9-9631-59a4f0fc75f6.png" width="350" height="622">
+<img src="https://user-images.githubusercontent.com/22052358/54502736-96c89200-4902-11e9-93ab-4b80fd242bde.png">

@@ -29,43 +29,43 @@ The class diagrams are updated when important changes are made, e.g. adding meth
 ### Activities
 | Class Diagram Link | Main feature(s) added |
 | ------- | --------------------- |
-| [v1.0.0](https://user-images.githubusercontent.com/17257425/51503438-090c7280-1da9-11e9-916d-1baf5c3ee223.png) | Initial architecture | 
-| [v1.1.0](https://user-images.githubusercontent.com/17257425/52544380-a3475100-2d7e-11e9-9f70-6022e9fb9bba.png) | Countdown timer |
-| [v2.1.0](https://user-images.githubusercontent.com/17257425/53917281-2f712f00-4032-11e9-8db4-28588e0a3e66.png) | Burstshot, Gridline, UI redesign |
-| [v2.2.0](https://user-images.githubusercontent.com/17257425/54538601-ea6ec600-496a-11e9-9a66-9473d74d4d7f.png) | Camera filters, GPS tag |
+| [Sprint 1](https://user-images.githubusercontent.com/17257425/51503438-090c7280-1da9-11e9-916d-1baf5c3ee223.png) | Initial architecture | 
+| [Sprint 2](https://user-images.githubusercontent.com/17257425/52544380-a3475100-2d7e-11e9-9f70-6022e9fb9bba.png) | Countdown timer |
+| [Sprint 3](https://user-images.githubusercontent.com/17257425/53917281-2f712f00-4032-11e9-8db4-28588e0a3e66.png) | Burstshot, Gridline, UI redesign |
+| [Sprint 4](https://user-images.githubusercontent.com/17257425/54538601-ea6ec600-496a-11e9-9a66-9473d74d4d7f.png) | Camera filters, GPS tag |
 
 
 
 ### Receivers
 | Class Diagram Link | Main feature(s) added |
 | ------- | --------------------- |
-| [v1.0.0](https://user-images.githubusercontent.com/17257425/51503449-1295da80-1da9-11e9-8c58-38b52f2203bb.png) | Initial architecture |
+| [Sprint 1](https://user-images.githubusercontent.com/17257425/51503449-1295da80-1da9-11e9-8c58-38b52f2203bb.png) | Initial architecture |
 
 ### Views
 | Class Diagram Link | Main feature(s) added |
 | ------- | --------------------- |
-| [v1.0.0](https://user-images.githubusercontent.com/17257425/51503450-1295da80-1da9-11e9-9c49-cdaa8ff189bc.png) | Initial architecture |
-| [v2.2.0](https://user-images.githubusercontent.com/17257425/54539066-d7102a80-496b-11e9-9bfb-4fd347b0c628.png) | Camera filters, GPS tag |
+| [Sprint 1](https://user-images.githubusercontent.com/17257425/51503450-1295da80-1da9-11e9-9c49-cdaa8ff189bc.png) | Initial architecture |
+| [Sprint 4](https://user-images.githubusercontent.com/17257425/54539066-d7102a80-496b-11e9-9bfb-4fd347b0c628.png) | Camera filters, GPS tag |
 
 
 ### Models
 | Class Diagram Link | Main feature(s) added |
 | ------- | --------------------- |
-| [v1.0.0](https://user-images.githubusercontent.com/17257425/51503448-11fd4400-1da9-11e9-8044-48d214525a2c.png) | Initial architecture |
+| [Sprint 1](https://user-images.githubusercontent.com/17257425/51503448-11fd4400-1da9-11e9-8044-48d214525a2c.png) | Initial architecture |
 
 ### Implementations
 | Class Diagram Link | Main feature(s) added |
 | ------- | --------------------- |
-| [v1.0.0](https://user-images.githubusercontent.com/17257425/51503446-11fd4400-1da9-11e9-97d5-32f42001aa72.png) | Initial architecture |  
-| [v2.1.0](https://user-images.githubusercontent.com/17257425/53917386-61829100-4032-11e9-9d43-225d2a5f7162.png) | Burstshot, Gridline, UI redesign | 
+| [Sprint 1](https://user-images.githubusercontent.com/17257425/51503446-11fd4400-1da9-11e9-97d5-32f42001aa72.png) | Initial architecture |  
+| [Sprint 3](https://user-images.githubusercontent.com/17257425/53917386-61829100-4032-11e9-9d43-225d2a5f7162.png) | Burstshot, Gridline, UI redesign | 
 
 ### Helpers
 | Class Diagram Link | Main feature(s) added |
 | ------- | --------------------- |
-| [v1.0.0](https://user-images.githubusercontent.com/17257425/51503444-11fd4400-1da9-11e9-8616-b9a4ec08eadd.png) | Initial architecture | 
-| [v1.1.0](https://user-images.githubusercontent.com/17257425/52544594-ad1d8400-2d7f-11e9-8b8f-391f6af8943f.png) | Countdown timer |
-| [v2.1.0](https://user-images.githubusercontent.com/17257425/53916872-42373400-4031-11e9-8b67-304cf341b54c.png) | Burstshot, Gridline, UI redesign |
-| [v2.2.0](https://user-images.githubusercontent.com/17257425/54539519-a8468400-496c-11e9-807e-c7a737c7abe3.png) | Camera filters, GPS tag |
+| [Sprint 1](https://user-images.githubusercontent.com/17257425/51503444-11fd4400-1da9-11e9-8616-b9a4ec08eadd.png) | Initial architecture | 
+| [Sprint 2](https://user-images.githubusercontent.com/17257425/52544594-ad1d8400-2d7f-11e9-8b8f-391f6af8943f.png) | Countdown timer |
+| [Sprint 3](https://user-images.githubusercontent.com/17257425/53916872-42373400-4031-11e9-8b67-304cf341b54c.png) | Burstshot, Gridline, UI redesign |
+| [Sprint 4](https://user-images.githubusercontent.com/17257425/54539519-a8468400-496c-11e9-807e-c7a737c7abe3.png) | Camera filters, GPS tag |
 
 
 

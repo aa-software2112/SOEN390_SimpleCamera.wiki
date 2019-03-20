@@ -99,3 +99,7 @@
 ## **Version 2.4.2** [[PR #133]](https://github.com/aa-software2112/SOEN390_SimpleCamera/pull/133)
 18/03/19
 * GPS feature: Unit Tests [[issue #96]](https://github.com/aa-software2112/SOEN390_SimpleCamera/issues/96)
+
+## **Version 2.4.3** [[PR #136]](https://github.com/aa-software2112/SOEN390_SimpleCamera/pull/136)
+18/03/19
+* Camera Filters: Unit Tests [[issue #90]](https://github.com/aa-software2112/SOEN390_SimpleCamera/issues/90)

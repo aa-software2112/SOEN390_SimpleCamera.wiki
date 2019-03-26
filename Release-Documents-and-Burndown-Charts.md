@@ -38,3 +38,7 @@ A release document will need to be prepared prior to the end of the every releas
 [Click here for Interactive version](https://docs.google.com/spreadsheets/d/e/2PACX-1vS3irqlI8x5b4N2yeVwZQ57ZZFRQtqlnhoHNFWOTdviTXQ1CAWL7Yndd6ggRWs4SOTqIvzFovX-dZ17/pubchart?oid=1076941376&format=interactive)
 
 ## Release 3
+
+### **Sprint 5 Burndown Chart**
+
+![Sprint 5 Burndown Chart](https://docs.google.com/spreadsheets/d/e/2PACX-1vS3irqlI8x5b4N2yeVwZQ57ZZFRQtqlnhoHNFWOTdviTXQ1CAWL7Yndd6ggRWs4SOTqIvzFovX-dZ17/pubchart?oid=1814402643&format=image)

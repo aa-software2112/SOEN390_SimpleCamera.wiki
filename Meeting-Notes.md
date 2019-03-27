@@ -47,3 +47,7 @@
 2019-03-13
 * Planned tasks and features for sprint 5
 * Created a new feature for sprint 5: QR code [#100](https://github.com/aa-software2112/SOEN390_SimpleCamera/issues/100)
+
+# Sprint 5 Meeting 1
+2019-03-27
+* Assigned tasks and features for sprint 6

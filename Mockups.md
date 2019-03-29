@@ -105,3 +105,13 @@ The small arrow on the right of the app is used to slide left to view the last i
 ## Remaining Disk Space
 <img src="https://user-images.githubusercontent.com/22052358/54501601-975e2a00-48fc-11e9-9631-59a4f0fc75f6.png" width="350" height="622">
 <img src="https://user-images.githubusercontent.com/22052358/54502736-96c89200-4902-11e9-93ab-4b80fd242bde.png" width="350" height="622">
+
+# Sprint 6
+
+## Share Photo/Video
+
+<img src="https://user-images.githubusercontent.com/25628075/55264509-04ea4e80-524b-11e9-918f-dbe5babb9833.jpg" width="350" height="622">
+<img src="https://user-images.githubusercontent.com/25628075/55264806-023c2900-524c-11e9-9e02-8f66793c32e2.jpg" width="350" height="622">
+
+* On the left, the Share buttons appears on the top button bar. Clicking on this button will allow the user to send the last picture or video taken to a contact of his/her choice.
+* On the right, the Android Share activity which appears following the Share button click.

@@ -1,16 +1,23 @@
 # Table of Contents
 ### [Sprint 2](https://github.com/aa-software2112/SOEN390_SimpleCamera/wiki/Mockups#sprint-2-1)  
 * [Countdown Timer](https://github.com/aa-software2112/SOEN390_SimpleCamera/wiki/Mockups#countdown-timer)
+
 ### [Sprint 3](https://github.com/aa-software2112/SOEN390_SimpleCamera/wiki/Mockups#sprint-3-1)
 * [UI Redesign](https://github.com/aa-software2112/SOEN390_SimpleCamera/wiki/Mockups#ui-redesign)
 * [Burst-shot](https://github.com/aa-software2112/SOEN390_SimpleCamera/wiki/Mockups#burst-shot)
 * [Grid Line](https://github.com/aa-software2112/SOEN390_SimpleCamera/wiki/Mockups#gridline)
+
 ### [Sprint 4](https://github.com/aa-software2112/SOEN390_SimpleCamera/wiki/Mockups#sprint-4-1)
 * [GPS Location Stamp](https://github.com/aa-software2112/SOEN390_SimpleCamera/wiki/Mockups#gps-location-stamp)
 * [Camera Filters](https://github.com/aa-software2112/SOEN390_SimpleCamera/wiki/Mockups#camera-filters)
+
 ### [Sprint 5](https://github.com/aa-software2112/SOEN390_SimpleCamera/wiki/Mockups#sprint-5-1)
 * [QR Code Scan](https://github.com/aa-software2112/SOEN390_SimpleCamera/wiki/Mockups#qr-code-scan)
 * [Remaining Disk Space](https://github.com/aa-software2112/SOEN390_SimpleCamera/wiki/Mockups#remaining-disk-space)
+
+### [Sprint 6](https://github.com/aa-software2112/SOEN390_SimpleCamera/wiki/Mockups#sprint-6-1)
+* [Share Photo/Video](https://github.com/aa-software2112/SOEN390_SimpleCamera/wiki/Mockups#share-photovideo)
+
 # Sprint 2
 
 ## Countdown Timer

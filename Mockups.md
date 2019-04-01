@@ -140,4 +140,4 @@ The small arrow on the right of the app is used to slide left to view the last i
 
 <img src="https://user-images.githubusercontent.com/35607307/55314616-86530400-5438-11e9-9693-7d67f7fa50e7.png" width="350" height="622">
 
-* The caption is stamped onto the captured photo.
+* The caption is stamped at the bottom left of the captured photo.

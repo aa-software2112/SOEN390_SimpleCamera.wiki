@@ -17,6 +17,7 @@
 
 ### [Sprint 6](https://github.com/aa-software2112/SOEN390_SimpleCamera/wiki/Mockups#sprint-6-1)
 * [Share Photo/Video](https://github.com/aa-software2112/SOEN390_SimpleCamera/wiki/Mockups#share-photovideo)
+* [Caption Stamp](https://github.com/aa-software2112/SOEN390_SimpleCamera/wiki/Mockups#caption-stamp)
 
 # Sprint 2
 
@@ -122,3 +123,9 @@ The small arrow on the right of the app is used to slide left to view the last i
 
 * On the left, the Share buttons appears on the top button bar second from the right-most button. Clicking on this button will allow the user to send the last picture or video taken to a contact of his/her choice.
 * On the right, the Android Share activity which appears following the Share button click.
+
+## Caption Stamp
+
+<img src="https://user-images.githubusercontent.com/35607307/55313843-c9ac7300-5436-11e9-810f-7d65b685bce9.png" width="350" height="622">
+<img src="https://user-images.githubusercontent.com/35607307/55313940-0bd5b480-5437-11e9-9d21-fccbc677c102.png" width="350" height="622">
+<img src="https://user-images.githubusercontent.com/35607307/55313960-1d1ec100-5437-11e9-87e1-a35fd80fa39b.png" width="350" height="622">

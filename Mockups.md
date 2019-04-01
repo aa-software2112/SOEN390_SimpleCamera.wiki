@@ -136,4 +136,8 @@ The small arrow on the right of the app is used to slide left to view the last i
 
 <img src="https://user-images.githubusercontent.com/35607307/55313960-1d1ec100-5437-11e9-87e1-a35fd80fa39b.png" width="350" height="622">
 
-* After capturing a photo and the Caption Stamp feature is activated, the user may enter the desired caption to stamp onto the photo.
+* After capturing a photo white the Caption Stamp feature is activated, the user may enter the desired caption to stamp onto the photo.
+
+<img src="https://user-images.githubusercontent.com/35607307/55313960-1d1ec100-5437-11e9-87e1-a35fd80fa39b.png" width="350" height="622">
+
+* The caption is stamped onto the captured photo.

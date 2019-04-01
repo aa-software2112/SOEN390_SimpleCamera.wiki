@@ -126,7 +126,7 @@ The small arrow on the right of the app is used to slide left to view the last i
 
 ## Caption Stamp
 
-<img src="https://user-images.githubusercontent.com/35607307/55314198-9f0eea00-5437-11e9-9a43-a9745f1ba9dc.png" width="350" height="622">
+<img src="https://user-images.githubusercontent.com/35607307/55314819-f6fa2080-5438-11e9-9371-710ea884e22a.png" width="350" height="622">
 
 * The Caption Stamp icon "A" is a white color when deactivated.
 

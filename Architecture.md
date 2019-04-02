@@ -24,7 +24,7 @@ The Class Diagram provides a detailed look at the important classes in our appli
 
 
 ## Class Diagrams
-The class diagrams are updated when important changes are made, e.g. adding methods or classes. This is usually the case when new features are implemented in each sprint. **We only update the diagrams where changes were made with respect to the previous version (e.g. no changes were made to the Receivers package in Sprint 2, so we did not update it)**. 
+The class diagrams are updated when important changes are made, e.g. adding methods or classes. This is usually the case when new features are implemented in each sprint. 
 
 See the [change log](https://github.com/aa-software2112/SOEN390_SimpleCamera/wiki/Change-Log) for references to pull requests of the changes seen in the diagrams below.
 

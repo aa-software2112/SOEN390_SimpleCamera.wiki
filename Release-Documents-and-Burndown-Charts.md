@@ -39,6 +39,10 @@ A release document will need to be prepared prior to the end of the every releas
 
 ## Release 3
 
+[Release 3 Grading Scheme](https://docs.google.com/spreadsheets/d/1AuEROCgd9XpoNg80g3EwbuM3g9NAJM_KyfTMC6lq-jA/edit#gid=0)
+
+[Release 3 Document](https://docs.google.com/document/d/1acD1f57HftG0w6f11M51Aomm9qVhHpjCi9zPEX0KFiw/edit?usp=drive_web&ouid=115345112696425040967)
+
 ### **Sprint 5 Burndown Chart**
 
 ![Sprint 5 Burndown Chart](https://docs.google.com/spreadsheets/d/e/2PACX-1vS3irqlI8x5b4N2yeVwZQ57ZZFRQtqlnhoHNFWOTdviTXQ1CAWL7Yndd6ggRWs4SOTqIvzFovX-dZ17/pubchart?oid=1814402643&format=image)

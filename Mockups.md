@@ -127,17 +127,13 @@ The small arrow on the right of the app is used to slide left to view the last i
 ## Caption Stamp
 
 <img src="https://user-images.githubusercontent.com/35607307/55314819-f6fa2080-5438-11e9-9371-710ea884e22a.png" width="350" height="622">
-
-* The Caption Stamp icon "A" is a white color when deactivated.
-
 <img src="https://user-images.githubusercontent.com/35607307/55314143-7b4ba400-5437-11e9-873d-38971ba0a77b.png" width="350" height="622">
 
-* The Caption Stamp icon "A" is a green color when activated.
+* (Left) The Caption Stamp icon "A" is a white color when deactivated.
+* (Right) The Caption Stamp icon "A" is a green color when activated.
 
 <img src="https://user-images.githubusercontent.com/35607307/55313960-1d1ec100-5437-11e9-87e1-a35fd80fa39b.png" width="350" height="622">
-
-* After capturing a photo white the Caption Stamp feature is activated, the user may enter the desired caption to stamp onto the photo.
-
 <img src="https://user-images.githubusercontent.com/35607307/55314616-86530400-5438-11e9-9693-7d67f7fa50e7.png" width="350" height="622">
 
-* The caption is stamped at the bottom left of the captured photo.
+* (Left) After capturing a photo white the Caption Stamp feature is activated, the user may enter the desired caption to stamp onto the photo.
+* (Right) The caption is stamped at the bottom left of the captured photo.

@@ -103,3 +103,43 @@
 ## **Version 2.4.3** [[PR #136]](https://github.com/aa-software2112/SOEN390_SimpleCamera/pull/136)
 18/03/19
 * Camera Filters: Unit Tests [[issue #90]](https://github.com/aa-software2112/SOEN390_SimpleCamera/issues/90)
+
+## **Version 3.0.1** [[PR #140]](https://github.com/aa-software2112/SOEN390_SimpleCamera/pull/140)
+31/03/19
+* Fixed a bug in the GPS feature which required internet connectivity [[issue #139]](https://github.com/aa-software2112/SOEN390_SimpleCamera/issues/139)
+
+## **Version 3.1.0** [[PR #141]](https://github.com/aa-software2112/SOEN390_SimpleCamera/pull/141)
+30/03/19
+* Added _Space Left_ Feature [[issue #112]](https://github.com/aa-software2112/SOEN390_SimpleCamera/issues/112)
+
+## **Version 3.1.1** [[PR #142]](https://github.com/aa-software2112/SOEN390_SimpleCamera/pull/142)
+01/04/19
+* Added Firebase to the application [[issue #106]](https://github.com/aa-software2112/SOEN390_SimpleCamera/issues/106)
+
+## **Version 3.1.2** [[PR #143]](https://github.com/aa-software2112/SOEN390_SimpleCamera/pull/143)
+01/04/19
+* Added Unit Tests for Storage Space Feature [[issue #113]](https://github.com/aa-software2112/SOEN390_SimpleCamera/issues/113)
+
+## **Version 3.1.3** [[PR #144]](https://github.com/aa-software2112/SOEN390_SimpleCamera/pull/144)
+01/04/19
+* Added Acceptance Tests for Storage Space Feature [[issue #114]](https://github.com/aa-software2112/SOEN390_SimpleCamera/issues/114)
+
+## **Version 3.1.4** [[PR #145]](https://github.com/aa-software2112/SOEN390_SimpleCamera/pull/145)
+01/04/19
+* Fixed a bug in the Filters feature to apply the filter after the picture is taken
+
+## **Version 3.2.0** [[PR #146]](https://github.com/aa-software2112/SOEN390_SimpleCamera/pull/146)
+01/04/19
+* Added QR Scanner Feature [[issue #107]](https://github.com/aa-software2112/SOEN390_SimpleCamera/issues/107)
+
+## **Version 3.2.1** [[PR #147]](https://github.com/aa-software2112/SOEN390_SimpleCamera/pull/147)
+01/04/19
+* Added Unit Tests for QR Scanner [[issue #102]](https://github.com/aa-software2112/SOEN390_SimpleCamera/issues/102)
+
+## **Version 3.2.2** [[PR #148]](https://github.com/aa-software2112/SOEN390_SimpleCamera/pull/148)
+01/04/19
+* Added Acceptance Tests for QR Scanner [[issue #104]](https://github.com/aa-software2112/SOEN390_SimpleCamera/issues/104)
+
+## **Version 3.2.3** [[PR #149]](https://github.com/aa-software2112/SOEN390_SimpleCamera/pull/149)
+01/04/19
+* Added mockup for the frontend of the Share Photo/Video Feature [[issue #120]](https://github.com/aa-software2112/SOEN390_SimpleCamera/issues/120)

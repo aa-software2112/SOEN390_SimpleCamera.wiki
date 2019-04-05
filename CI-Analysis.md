@@ -1,4 +1,21 @@
 # CI Analysis  
+## Build #495: Jacoco Output:  feat/auto_analyze_ci_jobs_#108  
+| package name | instruction coverage % | branch coverage % |  
+| ---: | :---: | :---:  |  
+com/simplemobiletools/camera/implementations | 34.86 | 6.25  
+com/simplemobiletools/camera/helpers | 9.75 | 0.0  
+com/simplemobiletools/camera | 100.0 | n/a  
+com/simplemobiletools/camera/activities | 35.18 | 25.06  
+com/simplemobiletools/camera/dialogs | 0.0 | 0.0  
+com/simplemobiletools/camera/extensions | 48.78 | 12.5  
+com/simplemobiletools/camera/models | 14.01 | 1.47  
+com/simplemobiletools/camera/receivers | 10.71 | n/a  
+com/simplemobiletools/camera/views | 12.11 | 5.31  
+  
+Total Instruction Coverage 22.0%  
+Total Branch Coverage 12.0%  
+***  
+  
 ## Build #495: Compile_n_test:  feat/auto_analyze_ci_jobs_#108  
 ### Build Metadata  
 **TRAVIS_JOB_NAME**: _n/a_  
@@ -61,6 +78,7 @@ BUILD SUCCESSFUL in 1m 28s
 #### INFO  
 1 actionable task: 1 executed  
 ***  
+  
   
   
   

@@ -1,4 +1,46 @@
 # CI Analysis  
+## Build #494: Compile_n_test:  feat/auto_analyze_ci_jobs_#108  
+### Build Metadata  
+**TRAVIS_JOB_NAME**: _n/a_  
+**TRAVIS_BRANCH**: feat/auto_analyze_ci_jobs_#108  
+**TRAVIS_JOB_NUMBER**: _494.2_  
+**TRAVIS_BUILD_NUMBER**: _494_  
+**TRAVIS_BUILD_STAGE_NAME**: Compile_n_test  
+**TRAVIS_COMMIT_RANGE**: _7101ca285cd2...7d7e915f28f7_  
+**TRAVIS_COMMIT**: _7d7e915f28f77c340099ab6d69b5dea0498cd35b_  
+**TRAVIS_PULL_REQUEST**: _false_  
+**TRAVIS_BUILD_WEB_URL**: https://travis-ci.com/aa-software2112/SOEN390_SimpleCamera/builds/107168873  
+**TRAVIS_JOB_WEB_URL**: https://travis-ci.com/aa-software2112/SOEN390_SimpleCamera/jobs/190553357  
+**Last Task Executed**: _> task :app:jacocotestreport_  
+### ERROR(S)  
+error: [tag] failed to resolve variable '${project.parent.version}'  
+error: [tag] failed to resolve variable '${project.parent.version}'  
+error: [tag] failed to resolve variable '${project.version}'  
+error: [tag] failed to resolve variable '${project.version}'  
+error: [tag] failed to resolve variable '${pom.groupid}'  
+error: [tag] failed to resolve variable '${pom.groupid}'  
+error: [tag] failed to resolve variable '${pom.version}'  
+error: [tag] failed to resolve variable '${pom.version}'  
+error: [tag] failed to resolve variable '${animal.sniffer.version}'  
+error: [tag] failed to resolve variable '${animal.sniffer.version}'  
+error: [tag] failed to resolve variable '${project.groupid}'  
+error: [tag] failed to resolve variable '${project.groupid}'  
+error: [tag] failed to resolve variable '${project.version}'  
+error: [tag] failed to resolve variable '${project.version}'  
+error: [tag] failed to resolve variable '${project.groupid}'  
+error: [tag] failed to resolve variable '${project.groupid}'  
+error: [tag] failed to resolve variable '${project.version}'  
+error: [tag] failed to resolve variable '${project.version}'  
+error: [tag] failed to resolve variable '${pom.groupid}'  
+error: [tag] failed to resolve variable '${pom.groupid}'  
+error: [tag] failed to resolve variable '${pom.version}'  
+error: [tag] failed to resolve variable '${pom.version}'  
+### SUCCESS(ES)  
+build successful in 4m 12s  
+#### INFO  
+25 actionable tasks: 25 executed  
+***  
+  
 ## Build #494: Linter:  feat/auto_analyze_ci_jobs_#108  
 ### Build Metadata  
 **TRAVIS_JOB_NAME**: _n/a_  
@@ -19,6 +61,7 @@ build successful in 1m 29s
 #### INFO  
 1 actionable task: 1 executed  
 ***  
+  
   
   
   

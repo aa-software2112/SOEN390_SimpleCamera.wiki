@@ -1,4 +1,24 @@
 # CI Analysis  
+## 489:489.1: feat/auto_analyze_ci_jobs_#108  
+### Build Metadata  
+**TRAVIS_JOB_NAME**: _n/a_  
+**TRAVIS_BRANCH**: feat/auto_analyze_ci_jobs_#108  
+**TRAVIS_JOB_NUMBER**: _489.1_  
+**TRAVIS_BUILD_NUMBER**: _489_  
+**TRAVIS_BUILD_STAGE_NAME**: _Tests_  
+**TRAVIS_COMMIT_RANGE**: _6686752014c5...0bf5d5649f39_  
+**TRAVIS_COMMIT**: _0bf5d5649f391f13f0e318bd49f4b0aff1328a15_  
+**TRAVIS_PULL_REQUEST**: _false_  
+**TRAVIS_BUILD_WEB_URL**: https://travis-ci.com/aa-software2112/SOEN390_SimpleCamera/builds/107167091  
+**TRAVIS_JOB_WEB_URL**: https://travis-ci.com/aa-software2112/SOEN390_SimpleCamera/jobs/190549787  
+### ERROR(S)  
+n/a  
+### SUCCESS(ES)  
+n/a  
+#### INFO  
+n/a  
+***  
+  
 ## 488:488.1: PR  
 ### Build Metadata  
 **TRAVIS_JOB_NAME**: _n/a_  
@@ -69,6 +89,7 @@ n/a
 ### SUCCESS(ES)  
 #### INFO  
 ***  
+  
   
   
   

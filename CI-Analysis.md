@@ -1,4 +1,25 @@
 # CI Analysis  
+## Build #510: Linter: PR develop  
+### Build Metadata  
+**TRAVIS_JOB_NAME**: _n/a_  
+**TRAVIS_BRANCH**: _develop_  
+**TRAVIS_JOB_NUMBER**: _510.1_  
+**TRAVIS_BUILD_NUMBER**: _510_  
+**TRAVIS_BUILD_STAGE_NAME**: _Linter_  
+**TRAVIS_COMMIT_RANGE**: _5d731e88a23744cd89f3775c5a1a89535de46903...bfd08fa1da73c67acb536fd0cbdb7bb6fd9dc738_  
+**TRAVIS_COMMIT**: _0c8d5a81e3ea40670380013d3a5e8d3c465e4b92_  
+**TRAVIS_PULL_REQUEST**: _153_  
+**TRAVIS_BUILD_WEB_URL**: https://travis-ci.com/aa-software2112/SOEN390_SimpleCamera/builds/107852665  
+**TRAVIS_JOB_WEB_URL**: https://travis-ci.com/aa-software2112/SOEN390_SimpleCamera/jobs/191944267  
+**Last Task Executed**: _> Task :app:ktlint_  
+### ERROR(S)  
+n/a  
+### SUCCESS(ES)  
+BUILD SUCCESSFUL in 1m 38s  
+#### INFO  
+1 actionable task: 1 executed  
+***  
+  
 ## Build #509: Linter:  feat/auto_analyze_ci_jobs_#108  
 ### Build Metadata  
 **TRAVIS_JOB_NAME**: _n/a_  
@@ -179,6 +200,7 @@ BUILD SUCCESSFUL in 1m 28s
 #### INFO  
 1 actionable task: 1 executed  
 ***  
+  
   
   
   

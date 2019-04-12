@@ -1,4 +1,21 @@
 # CI Analysis  
+## Build #516: Jacoco Output: PR develop  
+| package name | instruction coverage % | branch coverage % |  
+| ---: | :---: | :---:  |  
+com/simplemobiletools/camera/implementations | 34.86 | 6.25  
+com/simplemobiletools/camera/helpers | 9.73 | 0.0  
+com/simplemobiletools/camera | 100.0 | n/a  
+com/simplemobiletools/camera/activities | 35.35 | 25.17  
+com/simplemobiletools/camera/dialogs | 0.0 | 0.0  
+com/simplemobiletools/camera/extensions | 48.78 | 12.5  
+com/simplemobiletools/camera/models | 14.01 | 1.47  
+com/simplemobiletools/camera/receivers | 10.71 | n/a  
+com/simplemobiletools/camera/views | 12.04 | 5.16  
+  
+Total Instruction Coverage 22.0%  
+Total Branch Coverage 12.0%  
+***  
+  
 ## Build #516: Compile_n_test: PR develop  
 ### Build Metadata  
 **TRAVIS_JOB_NAME**: _n/a_  
@@ -562,6 +579,7 @@ BUILD SUCCESSFUL in 1m 28s
 #### INFO  
 1 actionable task: 1 executed  
 ***  
+  
   
   
   

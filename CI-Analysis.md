@@ -1,4 +1,21 @@
 # CI Analysis  
+## Build #513: Jacoco Output:  fix/#155_filter_after_resuming_activity  
+| package name | instruction coverage % | branch coverage % |  
+| ---: | :---: | :---:  |  
+com/simplemobiletools/camera/implementations | 34.86 | 6.25  
+com/simplemobiletools/camera/helpers | 9.73 | 0.0  
+com/simplemobiletools/camera | 100.0 | n/a  
+com/simplemobiletools/camera/activities | 35.26 | 24.94  
+com/simplemobiletools/camera/dialogs | 0.0 | 0.0  
+com/simplemobiletools/camera/extensions | 48.78 | 12.5  
+com/simplemobiletools/camera/models | 14.01 | 1.47  
+com/simplemobiletools/camera/receivers | 10.71 | n/a  
+com/simplemobiletools/camera/views | 11.98 | 5.16  
+  
+Total Instruction Coverage 22.0%  
+Total Branch Coverage 12.0%  
+***  
+  
 ## Build #513: Compile_n_test:  fix/#155_filter_after_resuming_activity  
 ### Build Metadata  
 **TRAVIS_JOB_NAME**: _n/a_  
@@ -402,6 +419,7 @@ BUILD SUCCESSFUL in 1m 28s
 #### INFO  
 1 actionable task: 1 executed  
 ***  
+  
   
   
   

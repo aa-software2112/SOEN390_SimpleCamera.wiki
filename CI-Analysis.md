@@ -1,4 +1,25 @@
 # CI Analysis  
+## Build #513: Linter:  fix/#155_filter_after_resuming_activity  
+### Build Metadata  
+**TRAVIS_JOB_NAME**: _n/a_  
+**TRAVIS_BRANCH**: fix/#155_filter_after_resuming_activity  
+**TRAVIS_JOB_NUMBER**: _513.1_  
+**TRAVIS_BUILD_NUMBER**: _513_  
+**TRAVIS_BUILD_STAGE_NAME**: _Linter_  
+**TRAVIS_COMMIT_RANGE**: _n/a_  
+**TRAVIS_COMMIT**: _148bf80ffe66817f4352f7d3f14a270847bff84c_  
+**TRAVIS_PULL_REQUEST**: _false_  
+**TRAVIS_BUILD_WEB_URL**: https://travis-ci.com/aa-software2112/SOEN390_SimpleCamera/builds/108172522  
+**TRAVIS_JOB_WEB_URL**: https://travis-ci.com/aa-software2112/SOEN390_SimpleCamera/jobs/192606708  
+**Last Task Executed**: _> Task :app:ktlint_  
+### ERROR(S)  
+n/a  
+### SUCCESS(ES)  
+BUILD SUCCESSFUL in 1m 36s  
+#### INFO  
+1 actionable task: 1 executed  
+***  
+  
 ## Build #512: Jacoco Output:  develop  
 | package name | instruction coverage % | branch coverage % |  
 | ---: | :---: | :---:  |  
@@ -339,6 +360,7 @@ BUILD SUCCESSFUL in 1m 28s
 #### INFO  
 1 actionable task: 1 executed  
 ***  
+  
   
   
   

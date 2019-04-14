@@ -143,3 +143,31 @@
 ## **Version 3.2.3** [[PR #149]](https://github.com/aa-software2112/SOEN390_SimpleCamera/pull/149)
 01/04/19
 * Added mockup for the frontend of the Share Photo/Video Feature [[issue #120]](https://github.com/aa-software2112/SOEN390_SimpleCamera/issues/120)
+
+## **Version 3.2.4** [[PR #151]](https://github.com/aa-software2112/SOEN390_SimpleCamera/pull/151)
+03/04/19
+* Fixed a bug in Travis
+
+## **Version 3.2.5** [[PR #152]](https://github.com/aa-software2112/SOEN390_SimpleCamera/pull/152)
+03/04/19
+*Added Stamp Caption Mockup [[issue #126]](https://github.com/aa-software2112/SOEN390_SimpleCamera/issues/126)
+
+## **Version 3.3.0** [[PR #154]](https://github.com/aa-software2112/SOEN390_SimpleCamera/pull/154)
+07/04/19
+* Added Share Photo/Video Feature [[issue #122]](https://github.com/aa-software2112/SOEN390_SimpleCamera/issues/122)
+
+## **Version 3.4.0** [[PR #153]](https://github.com/aa-software2112/SOEN390_SimpleCamera/pull/153)
+10/04/19
+* Added CI Job Analyzer[[issue #108]](https://github.com/aa-software2112/SOEN390_SimpleCamera/issues/108)
+
+## **Version 3.5.0** [[PR #156]](https://github.com/aa-software2112/SOEN390_SimpleCamera/pull/156)
+14/04/19
+* Added Stamp Caption Feature [[issue #127]](https://github.com/aa-software2112/SOEN390_SimpleCamera/issues/127)
+
+## **Version 3.5.1** [[PR #157]](https://github.com/aa-software2112/SOEN390_SimpleCamera/pull/157)
+13/04/19
+* Fixed a bug related to default filter on home screen [[issue #155]](https://github.com/aa-software2112/SOEN390_SimpleCamera/issues/155)
+
+## **Version 3.5.2** [[PR #159]](https://github.com/aa-software2112/SOEN390_SimpleCamera/pull/159)
+14/04/19
+* Added unit tests for Stamp Caption feature [[issue #128]](https://github.com/aa-software2112/SOEN390_SimpleCamera/issues/128)

@@ -1,4 +1,46 @@
 # CI Analysis  
+## Build #532: Compile_n_test:  master  
+### Build Metadata  
+**TRAVIS_JOB_NAME**: _n/a_  
+**TRAVIS_BRANCH**: _master_  
+**TRAVIS_JOB_NUMBER**: _532.2_  
+**TRAVIS_BUILD_NUMBER**: _532_  
+**TRAVIS_BUILD_STAGE_NAME**: Compile_n_test  
+**TRAVIS_COMMIT_RANGE**: _5c09a68fafa7...cef2268afed0_  
+**TRAVIS_COMMIT**: _cef2268afed059b4f2ce27d99dede39e345dfda0_  
+**TRAVIS_PULL_REQUEST**: _false_  
+**TRAVIS_BUILD_WEB_URL**: https://travis-ci.com/aa-software2112/SOEN390_SimpleCamera/builds/108389549  
+**TRAVIS_JOB_WEB_URL**: https://travis-ci.com/aa-software2112/SOEN390_SimpleCamera/jobs/193049718  
+**Last Task Executed**: _> Task :app:jacocoTestReport_  
+### ERROR(S)  
+ERROR: [TAG] Failed to resolve variable '${project.parent.version}'  
+ERROR: [TAG] Failed to resolve variable '${project.parent.version}'  
+ERROR: [TAG] Failed to resolve variable '${project.version}'  
+ERROR: [TAG] Failed to resolve variable '${project.version}'  
+ERROR: [TAG] Failed to resolve variable '${pom.groupId}'  
+ERROR: [TAG] Failed to resolve variable '${pom.groupId}'  
+ERROR: [TAG] Failed to resolve variable '${pom.version}'  
+ERROR: [TAG] Failed to resolve variable '${pom.version}'  
+ERROR: [TAG] Failed to resolve variable '${animal.sniffer.version}'  
+ERROR: [TAG] Failed to resolve variable '${animal.sniffer.version}'  
+ERROR: [TAG] Failed to resolve variable '${project.groupId}'  
+ERROR: [TAG] Failed to resolve variable '${project.groupId}'  
+ERROR: [TAG] Failed to resolve variable '${project.version}'  
+ERROR: [TAG] Failed to resolve variable '${project.version}'  
+ERROR: [TAG] Failed to resolve variable '${project.groupId}'  
+ERROR: [TAG] Failed to resolve variable '${project.groupId}'  
+ERROR: [TAG] Failed to resolve variable '${project.version}'  
+ERROR: [TAG] Failed to resolve variable '${project.version}'  
+ERROR: [TAG] Failed to resolve variable '${pom.groupId}'  
+ERROR: [TAG] Failed to resolve variable '${pom.groupId}'  
+ERROR: [TAG] Failed to resolve variable '${pom.version}'  
+ERROR: [TAG] Failed to resolve variable '${pom.version}'  
+### SUCCESS(ES)  
+BUILD SUCCESSFUL in 5m 0s  
+#### INFO  
+26 actionable tasks: 26 executed  
+***  
+  
 ## Build #531: Jacoco Output: PR master  
 | package name | instruction coverage % | branch coverage % |  
 | ---: | :---: | :---:  |  
@@ -1379,6 +1421,7 @@ BUILD SUCCESSFUL in 1m 28s
 #### INFO  
 1 actionable task: 1 executed  
 ***  
+  
   
   
   

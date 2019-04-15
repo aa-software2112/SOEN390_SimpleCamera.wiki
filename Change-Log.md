@@ -168,6 +168,10 @@
 13/04/19
 * Fixed a bug related to default filter on home screen [[issue #155]](https://github.com/aa-software2112/SOEN390_SimpleCamera/issues/155)
 
-## **Version 3.5.2** [[PR #159]](https://github.com/aa-software2112/SOEN390_SimpleCamera/pull/159)
+## **Version 3.5.2** [[PR #161]](https://github.com/aa-software2112/SOEN390_SimpleCamera/pull/161)
 14/04/19
 * Added unit tests for Stamp Caption feature [[issue #128]](https://github.com/aa-software2112/SOEN390_SimpleCamera/issues/128)
+
+## **Version 3.5.2** [[PR #160]](https://github.com/aa-software2112/SOEN390_SimpleCamera/pull/160)
+14/04/19
+* Added unit tests for Share photo/video [[issue #123]](https://github.com/aa-software2112/SOEN390_SimpleCamera/issues/123)

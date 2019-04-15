@@ -172,6 +172,6 @@
 14/04/19
 * Added unit tests for Stamp Caption feature [[issue #128]](https://github.com/aa-software2112/SOEN390_SimpleCamera/issues/128)
 
-## **Version 3.5.2** [[PR #160]](https://github.com/aa-software2112/SOEN390_SimpleCamera/pull/160)
+## **Version 3.6.2** [[PR #160]](https://github.com/aa-software2112/SOEN390_SimpleCamera/pull/160)
 14/04/19
 * Added unit tests for Share photo/video [[issue #123]](https://github.com/aa-software2112/SOEN390_SimpleCamera/issues/123)
